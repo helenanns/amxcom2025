@@ -1,7 +1,5 @@
 # Dependencies
 node_modules/
-vendor/
-assets/
 
 # Environment variables
 .env
