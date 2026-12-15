@@ -1,0 +1,39 @@
+@import './base/imports';
+
+.l-page {
+  padding-top: 124px;
+  padding-bottom: 40px;
+  color: #fff;
+
+  @media (min-width: $lg) {
+    grid-template-columns: 3fr 1fr;
+    gap: 4.3rem;
+    padding-top: 180px;
+  }
+
+  h1 {
+    color: $red;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 1.5em;
+    text-align: center;
+  }
+
+
+   p {
+    line-height: 1.75;
+    margin-bottom: 1.8em;
+  }
+
+  a {
+    color: $blue;
+    text-decoration: underline;
+
+    &:hover,
+    &:focus {
+      color: #fff;
+      text-decoration: none;
+      outline: none;
+    }
+  }
+}

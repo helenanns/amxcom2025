@@ -1,0 +1,349 @@
+.m-posts {
+  background-color: #c4c4c4;
+  padding-bottom: 13vw;
+  margin-top: 1px;
+  position: relative;
+
+  @media (min-width: $lg) {
+    padding-top: vw(290, 1920);
+    padding-bottom: 0;
+    background-image: url(../img/posts-bg-desktop.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: 0 15%;
+    clip-path: polygon(0 15%, 100% 0%, 100% 100%, 0 100%);
+    margin-top: - vw(117, 1920);
+  }
+
+  @media (min-width: $xl) {
+    padding-top: 290px;
+    background-position: center 134px;
+    margin-top: -117px;
+  }
+
+  .m-posts-wrapper {
+    @media (min-width: $lg) {
+      max-width: 60.2vw;
+      padding: 0;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    @media (min-width: $xl) {
+      max-width: 1159px;	
+    }
+  }
+
+  .m-posts-container {
+    padding: 22.6vw 13.5vw 5.7vw;
+    background-image: url(../img/posts-bg-top.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: relative;
+
+    @media (min-width: $lg) {
+      padding: 0;
+      max-width: 53%;
+      background-image: none;
+      padding-left: vw(40, 1920);
+    }
+    @media (min-width: $xl) {
+      padding-left: 40px;
+    }
+  }
+
+  .m-posts-title {
+    font-size: vw(118, 1080);
+    color: #151515;
+    line-height: 1.2;
+    font-weight: 500;
+
+    @media (min-width: $lg) {
+      font-size: vw(59, 1920);
+    }
+
+    @media (min-width: $xl) {
+      font-size: 59px;
+    }
+  }
+
+  .m-posts-subtitle {
+    font-family: "Playfair Display", serif;
+    text-transform: uppercase;
+    color: $red;
+    font-size: vw(155, 1080);
+    font-weight: 600;
+    margin-top: -1.7vw;
+
+    @media (min-width: $lg) {
+      font-size: vw(77, 1920);
+      margin-top: vw(-8, 1920);
+    }
+
+    @media (min-width: $xl) {
+      font-size: 77px;
+      margin-top: -8px;
+    }
+  }
+
+  .m-posts-descricao {
+    font-size: vw(55, 1080);
+    line-height: 1.18;
+    margin: 1.02em 0 0;
+
+    @media (min-width: $lg) {
+      font-size: vw(24, 1920);
+      margin: 1.2em 0 1.5em;
+      line-height: 1.25;
+    }
+
+    @media (min-width: $xl) {
+      font-size: 24px;
+    }
+
+    span {
+      max-width: 84%;
+      display: block;
+    }
+
+    strong {
+      color: $red;
+      text-transform: uppercase;
+      display: block;
+      max-width: 95%;
+      font-weight: 700;
+      @media (min-width: $lg) {
+        max-width: 60%;
+      }
+    }
+  }
+
+  .m-posts-img {
+    background-image: url('../img/posts-bg-mobile.jpg');
+    background-size: cover;
+    padding-top: 9.2vw;
+    margin-top: -9.8vw;
+
+    img {
+      width: 100%;
+      height: auto;
+      margin-top: 1.1vw;
+      margin-left: -.5vw;
+
+      @media (min-width: $lg) {
+        margin-top: 0;
+        position: absolute;
+        right: 0;
+        top: - vw(61, 1920);
+        bottom: 0;
+        width: vw(586, 1920);
+      }
+
+      @media (min-width: $xl) {
+        position: absolute;
+        top: -61px;
+        bottom: 0;
+        width: 586px;
+      }
+    }
+
+    @media (min-width: $lg) {
+      background-image: none;
+      margin-top: 0;
+      padding-top: 0;
+    }
+  }
+
+  .m-posts-content {
+    font-size: vw(55, 1080);
+    margin-top: -12vw;
+    margin-bottom: 4vw;
+    padding: 0 12vw 0 14.5vw;
+    line-height: 1.2;
+
+    @media (min-width: $lg) {
+      font-size: vw(24, 1920);
+      margin-top: 0;
+      padding: 0 0 0 vw(43, 1920);
+      width: 53%;
+      margin-bottom: vw(45, 1920);
+      line-height: 1.25;
+    }
+    
+    @media (min-width: $xl) {
+      padding: 0 0 0 43px;
+      font-size: 24px;
+      margin-bottom: 45px;
+    }
+
+    p {
+      margin: 1.3em 0;
+
+      &:last-of-type {
+        margin-bottom: 0;
+      }
+    }
+
+  }
+
+  ul {
+
+    @media (min-width: $lg) {
+      display: flex;
+      justify-content: space-between;
+      width: calc(100% - vw(37, 1920));
+      margin: 0 auto;
+      border-top: 2px solid #fff;
+      border-bottom: 2px solid #fff
+    }
+
+    @media (min-width: $xl) {
+      width: 100%;
+      width: calc(100% - 37px);
+    }
+
+    li {
+      border-bottom: 2px solid #fff;
+      padding: 5.6vw 9.1vw 7.2vw;
+
+      @media (min-width: $lg) {
+        padding: vw(40, 1920) 0 vw(39, 1920) 0;
+        border-bottom: 0;
+      }
+
+      @media (min-width: $xl) {
+        padding: 40px 0 39px 0;
+      }
+
+      
+      &:nth-child(1n) {
+        @media (min-width: $lg) {
+          width: 182px;
+          padding-left: 33px;
+        }
+        @media (min-width: $xl) {
+          width: vw(185, 1920);
+          padding-left: vw(33, 1920);
+        }
+      }
+      
+      &:nth-child(2n) {
+        @media (min-width: $lg) {
+          min-width: vw(238, 1920);
+          width: vw(238, 1920);
+          padding-left: vw(47, 1920);
+        }
+        @media (min-width: $xl) {
+          min-width: 238px;
+          width: 238px;
+          padding-left: 47px;
+        }
+        .m-post-item{
+          flex-direction: row-reverse;
+          @media (min-width: $lg) {
+            flex-direction: column;
+          }
+        }
+      }
+
+      &:nth-child(3n) {
+        @media (min-width: $lg) {
+          min-width: vw(280, 1920);
+          width: vw(307, 1920);
+          padding-left:  vw(23, 1920);
+        }
+        
+        @media (min-width: $xl) {
+          min-width: 280px;
+          width: 307px;
+          padding-left: 23px;
+        }
+      }
+
+      &:last-child {
+        border-bottom: none;
+
+        @media (min-width: $lg) {
+          width: vw(266, 1920);
+          padding-left: vw(20, 1920);
+        }
+        
+        @media (min-width: $xl) {
+          padding-left: 20px;
+          width: 266px;
+        }
+        
+      }
+
+    }
+  } 
+
+  .m-post-item {
+    display: flex;
+    align-items: center;
+    font-size: vw(55, 1080);
+    gap: vw(24, 1080);
+    line-height: 1.18;
+
+    @media (min-width: $lg) {
+      flex-direction: column;
+      text-align: center;
+      font-size: vw(24, 1920);
+      line-height: 1.1;
+      gap: vw(20, 1920);
+    }
+
+    @media (min-width: $xl) {
+      font-size: 24px;
+      gap: 20px;
+    }
+  }
+
+
+  .m-posts-icon {
+    background: linear-gradient(140deg, #c10b13 0%, #e62331 100%);
+    width: vw(186, 1080);
+    min-width: vw(186, 1080);
+    aspect-ratio: 1;
+    position: relative;
+    clip-path: polygon(0px 0, calc(100% - 3vw) 0, 100% 18%, 100% 100%, 3vw 100%, 0 82%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @media (min-width: $lg) {
+      height: vw(82, 1920);
+      width: vw(82, 1920);
+      min-width: vw(82, 1920);
+      clip-path: polygon(0px 0, calc(100% - vw(14, 1920)) 0, 100% 18%, 100% 100%, vw(14, 1920) 100%, 0 82%);
+    }
+
+    @media (min-width: $xl) {
+      height: 82px;
+      width: 82px;
+      min-width: 82px;
+      clip-path: polygon(0px 0, calc(100% - 14px) 0, 100% 18%, 100% 100%, 14px 100%, 0 82%);
+    }
+
+    img {
+      max-width: 60%;
+      height: auto;
+    }
+  }
+
+  .m-posts-button {
+    padding: 9vw 14.5vw 0;
+
+    @media (min-width: $lg) {
+      padding: vw(52, 1920) 0 vw(69, 1920);
+      max-width: vw(384, 1920);
+      margin: 0 auto;
+    }
+
+    @media (min-width: $xl) {
+      padding: 52px 0 69px;
+      max-width: 384px;
+      margin: 0 auto;
+    }
+  }
+}

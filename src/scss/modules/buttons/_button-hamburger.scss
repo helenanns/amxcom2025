@@ -1,0 +1,41 @@
+.m-button-hamburger {
+	background: transparent;
+	border: none;
+	width: rem(30px);
+	height: rem(30px);
+	position: relative;
+	padding: 0;
+	cursor: pointer;
+	outline: none;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	& > .m-button-hamburger-inner {
+		display: block;
+		background: #fff;
+		height: 5px;
+		width: 30px;
+		position: relative;
+		top: 0;
+
+		&:after,
+		&:before {
+			height: 100%;
+			display: block;
+			content: '';
+			background: #fff;
+			position: absolute;
+		}
+		&:before {
+			top: -11px;
+			width: 100%;
+		}
+		&:after {
+			top: 12px;
+			width: 100%;
+			position: relative;
+		}
+	}
+}
+

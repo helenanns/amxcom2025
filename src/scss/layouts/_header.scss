@@ -1,0 +1,466 @@
+@import '../modules/buttons/button-hamburger';
+
+.m-header {
+	color: #fff;
+	width: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	margin: 0 auto;
+	z-index: 99999;
+	transition: transform .45s ease, height .3s ease;
+	font-size: rem(14px);
+	font-weight: 500;
+	height: 108px;
+
+	@media (min-width: $lg) {
+		max-height: none;
+		height: 143px;
+		transition: 0s;
+		position: absolute;
+
+		.m-header__wrapper {
+			display: flex;
+			align-items: center;
+			width: 100%;
+			margin: 0 auto;
+			height: 60px;
+			padding: 0 34px;
+		}
+	}
+
+	@media (min-width: $xl) {
+		height: 182px;
+	}
+
+		a {
+			color: #fff;
+			text-decoration: none;
+			line-height: 1.2;
+			cursor: pointer;
+			display: block;
+			display: inline-block;
+			padding-bottom: 11px;
+			padding-top: 11px;
+			margin-bottom: 7px;
+			letter-spacing: 0.1em;
+			text-transform: uppercase;
+
+			@media (min-width: $lg) {
+				text-align: center;
+				font-size: rem(13px);
+				margin: 0;
+				padding: 0;
+				position: relative;
+
+				&:not(.m-header__main__logo):before {
+					position: absolute;
+					content: '';
+					background: $red;
+					display: block;
+					width: 0%;
+					bottom: -7px;
+        	height: 2px;
+					left: 0;
+					transition: .3s ease;
+				}
+
+				&:hover:before {
+					width: 72%;
+				}
+				&:focus:before {
+					width: 100%;
+				}
+			}
+		}
+
+	.m-header__main {
+		width: 100%;
+		position: absolute;
+
+		@media (min-width: $lg) {
+			order: 1;
+			border-bottom: 0;
+			box-shadow: none;
+			position: inherit;
+			padding: 0;
+			height: 100%;
+		}
+
+		.container {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			padding: 12px 34px;
+			height: 108px;
+
+			@media (min-width: $lg) {
+				padding: 0;
+				gap: 40px;
+				height: 100%;
+        display: flex;
+        align-items: center;
+			}
+
+			@media (min-width: $xl) {
+				max-width: 1300px;
+			}
+		}
+
+		.m-header__main__logo {
+
+			position: relative;
+    	z-index: 100;
+
+			picture {
+				display: flex;
+			}
+
+			img {
+				position: relative;
+				width: 76px;
+    		height: auto;
+
+				@media (min-width: $lg) {
+        	width: 76px;
+				}
+
+				@media (min-width: $xl) {
+					width: 110px;
+				}
+			}
+		}
+	}
+	 
+	.m-header__menu {
+		opacity: 0;
+		background-color: rgba(0, 0, 0, 0.25);
+		transition: opacity 0.3s ease-in-out;
+		height: auto;
+		width: 100%;
+		display: none;
+		font-size: rem(14px);
+		top: 64px;
+		z-index: 1;
+		right: 0;
+		text-align: right;
+		padding: 20px 20px 34px;
+
+		@media (min-width: $lg) {
+			z-index: 99;
+			opacity: 1;
+			background-color: transparent;
+			display: flex!important;
+			opacity: 1!important;
+			align-items: center;
+			height: 100%;
+			position: absolute;
+			filter: none;
+			margin: 0 auto;
+			width: 100%;
+			max-width: 800px;
+			padding: 20px 0;
+			position: inherit;
+			margin: 0;
+			width: fit-content;
+			margin-left: auto;
+    	padding-top: 12px;
+			top: 0;
+			left: 0;
+			right: 0;
+			margin: auto;
+			width: 100%;
+			max-width: 60.2vw;
+			padding-left: 150px;
+
+			.menu-header-container {
+				height: 100%;
+			}
+		}
+
+		@media (min-width: $xl) {
+				max-width: 1215px;
+		}
+
+		.m-header__menu__nav {
+			@media (min-width: $lg) {
+				display: flex;
+				gap: 26px;
+				position: inherit;
+				height: auto;
+				background-color: transparent;
+				width: fit-content;
+				padding: 0;
+				height: 100%;
+				margin: auto;
+			}
+
+			li {
+				text-align: center;
+
+				@media (min-width: $lg) {
+					padding-bottom: 0;
+					padding-top: 0;
+					display: flex;
+					align-items: center;
+					justify-content: center;
+				}
+
+				&:last-of-type {
+					padding-bottom: 0;
+					border-bottom: 0;
+				}
+			}
+
+			#menu-item-1668.current-menu-item a,
+			li.current_page_parent a, {
+				&:before{
+					width: 100%;
+				}
+			}
+
+			li.menu-item-133 a,
+			li.menu-item-134 a{
+				font-weight: 400!important;
+			}
+
+			li.menu-item-has-children {
+				position: relative;
+				cursor: pointer;
+
+				span:after {
+					content: '';
+					background-image: url(../img/icons/arrow-down.svg);
+					display: inline-block;
+					height: 8px;
+					width: 11px;
+					background-size: contain;
+					background-position: center;
+					background-repeat: no-repeat;
+					transition: 0.25s ease;
+					cursor: pointer;
+					position: absolute;
+					right: 24px;
+					top: 21px;
+					margin: auto;
+					opacity: 0.8;
+					transform: rotate(-90deg);
+
+					@media (min-width: $lg) {
+						position: relative;
+						top: -2px;
+						right: inherit;
+						margin-left: 8px;
+						height: 6px;
+						width: 8px;
+						transform: rotate(0);
+					}
+				}
+				&:before {
+					@media (min-width: $lg) {
+						content: '';
+						display: block;
+						width: calc(100% + 12px);
+						height: 2px;
+						bottom: 0;
+						z-index: 99;
+						left: -12px;
+						position: absolute;
+						transition: 0.3s ease-in-out;
+					}
+				}
+				&.is-active {
+					span:after {
+						transform: rotate(0);
+					}
+					.sub-menu {
+						max-height: 400px;
+					}
+
+					@media (min-width: $lg) {
+						&:before {
+							@media (min-width: $lg) {
+								background-color: $white;
+							}
+						}
+						.sub-menu {
+							opacity: 1;
+							visibility: visible;
+							max-height: inherit;
+						}
+					}
+				}
+			}
+
+			li.blog a{
+				@media (max-width: $lg) {
+					width: 118px;
+				}
+			}
+
+			.sub-menu {
+				padding-left: 20px;
+				max-height: 0;
+				overflow: hidden;
+
+				@media (min-width: $lg) {
+					max-height: none;
+					position: absolute;
+					top: 60px;
+					left: -12px;
+					background: opacity($black, 0.9);
+					padding: 20px 26px 26px;
+					width: 253px;
+					opacity: 0;
+					visibility: hidden;
+					transition: opacity 0.35s ease, visibility 0.35s ease;
+				}
+
+				li {
+					border-bottom: 0;
+					padding-bottom: 0;
+					text-transform: initial;
+					@media (min-width: $lg) {
+						margin-bottom: 31px;
+					}
+
+					&:last-of-type {
+						margin-bottom: 0;
+					}
+					&:before {
+						display: none;
+					}
+					&:first-of-type {
+						margin-top: 6px;
+						@media (min-width: $lg) {
+							margin-top: 0;
+						}
+					}
+
+					a {
+						color: opacity($white, 0.7);
+						transition: 0.15s ease;
+						&:hover {
+							color: opacity($white, 1);
+						}
+					}
+				}
+			}
+		}
+	}
+
+	
+	&.scroll-up,
+	&.scrolled.active {
+		@media (max-width: $lg) {
+			transform: translate3d(0, 0, 0);
+			position: fixed;
+			height: 64px;
+
+			.container {
+				backdrop-filter: blur(10px);
+				-webkit-backdrop-filter: blur(10px);
+				height: 64px;
+			}
+
+			.m-header__main .m-header__main__logo img {
+				height: 40px;
+				width: auto;
+			}
+
+			.m-header__main {
+				background-color: rgb(0 0 0 / 25%);
+				backdrop-filter: blur(10px);
+				-webkit-backdrop-filter: blur(10px);
+				max-height: 64px;
+			}
+		}
+	}
+
+	&.scrolled{
+
+		@media (max-width: $lg) {
+
+			&:not(.active) {
+				@media (max-width: $lg) {
+					transform: translate3d(0, -100%, 0);
+				}
+			}
+
+			&.active { 
+				position: fixed;
+				.container { 
+					max-height: 100vh;
+				}
+			}
+		}
+	}
+
+	&.active {
+		transform: translate3d(0, 0, 0);
+
+		.m-header__main {
+			max-height: 100vh!important;
+			transition: max-height 1s ease-out;
+			backdrop-filter: blur(10px);
+			-webkit-backdrop-filter: blur(10px);
+			background-color: rgba(0, 0, 0, 0.25);
+
+			.container { 
+				backdrop-filter: blur(10px);
+				-webkit-backdrop-filter: blur(10px);
+				background-color: rgba(0, 0, 0, 0.25);
+			}
+		}
+	}
+}
+
+
+
+.fixo {
+		display: none;
+
+		@media (min-width: $lg) {
+			display: block;
+			top: 0;
+			background-color: #000000cf;
+			-webkit-backdrop-filter: blur(10px);
+    	backdrop-filter: blur(10px);
+			height: 80px;
+			position: fixed;
+			width: 100%;
+			z-index: 999;
+			top: -82px;
+			transition: top 0.3s;
+			border-bottom: 1px solid #000000;
+
+			.container {
+				display: flex;
+        align-items: center;
+        height: 100%;
+				gap: 78px;
+			}
+
+			.logo::before {
+				display: none!important;
+			}
+
+			.logo img {
+				height: 45px;
+        width: auto;
+        position: relative;
+        top: 1px;
+			}
+
+			.header-nav {
+				display: flex;
+				gap: 26px;
+			}
+		}
+
+}
+
+.scrolling .fixo {
+	top: 0;
+}

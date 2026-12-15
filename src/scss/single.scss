@@ -1,0 +1,401 @@
+@import './base/imports';
+@import './components/sidebar';
+
+/* ==================================================
+   LAYOUT – SINGLE
+================================================== */
+
+.l-single-wrapper {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 20px;
+	align-items: start;
+	padding-top: 124px;
+	padding-bottom: 40px;
+
+	@media (min-width: $lg) {
+		grid-template-columns: 3fr 1fr;
+		gap: 4.3rem;
+		padding-top: 180px;
+	}
+}
+
+.l-single__infos {
+	display: flex;
+}
+
+.l-single-thumbnail img {
+	width: 100%;
+	height: auto;
+	margin-top: 24px;
+	margin-bottom: 24px;
+	border-radius: 8px;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ==================================================
+   CONTENT – TYPOGRAPHY & ELEMENTS
+================================================== */
+
+.l-single__content {
+	font-size: rem(16px);
+	color: #fff;
+
+	@media (min-width: $lg) {
+		font-size: rem(17px);
+	}
+
+	.l-single__infos {
+		display: flex;
+	}
+
+	& > .heart-this-wrap,
+	& > .post-views {
+		display: none;
+	}
+
+	/* ---------- Headings ---------- */
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		font-weight: 700;
+		line-height: 1.3;
+		margin: 2em 0 1.5em;
+		scroll-margin-top: 80px;
+	}
+
+	h1 {
+		margin-top: 0;
+		margin-bottom: 12px;
+		font-size: rem(17px);
+		text-transform: uppercase;
+		letter-spacing: 0.5px;
+
+		@media (min-width: $lg) {
+			font-size: rem(28px);
+			margin-bottom: 19px;
+		}
+	}
+
+	h2 {
+		font-size: rem(21px);
+		font-weight: 600;
+
+		@media (min-width: $lg) {
+			font-size: rem(24px);
+		}
+
+		&:after {
+			display: none;
+		}
+	}
+
+	h3 {
+		font-size: rem(19px);
+		@media (min-width: $lg) {
+			font-size: rem(21px);
+		}
+	}
+
+	h4 {
+		font-size: rem(17px);
+		@media (min-width: $lg) {
+			font-size: rem(16px);
+		}
+	}
+
+	h5 {
+		font-size: rem(15px);
+		@media (min-width: $lg) {
+			font-size: rem(16px);
+		}
+	}
+
+	/* ---------- Text ---------- */
+	p {
+		line-height: 1.75;
+		margin-bottom: 1.8em;
+	}
+
+	a {
+		color: #b70004;
+		text-decoration: underline;
+
+		&:hover,
+		&:focus {
+			color: #b70004;
+			outline: none;
+		}
+	}
+
+	/* ---------- Lists ---------- */
+	ul,
+	ol {
+		padding-left: 1.5em;
+		margin-bottom: 1.8em;
+		list-style: auto;
+
+		li {
+			margin-bottom: 0.75em;
+			line-height: 1.6;
+		}
+	}
+
+	/* ---------- Media ---------- */
+	img {
+		max-width: 100%;
+		display: block;
+		border-radius: 8px;
+		box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+		// margin: 1.3em 0;
+	}
+
+	iframe {
+		display: block;
+		width: 100%;
+		height: 181px;
+		margin: 0 auto 1.8em;
+		border-radius: 10px;
+
+		@media (min-width: $lg) {
+			height: 473px;
+		}
+	}
+
+	/* ---------- Align WP ---------- */
+	.alignleft,
+	.alignright,
+	.aligncenter,
+	.alignnone {
+		margin: 2em 0;
+	}
+
+	.alignleft {
+		float: left;
+		margin-right: 1.5em;
+	}
+	.alignright {
+		float: right;
+		margin-left: 1.5em;
+	}
+	.aligncenter {
+		margin-left: auto;
+		margin-right: auto;
+		clear: both;
+	}
+
+	.alignwide {
+		max-width: 1200px;
+		margin: 0 auto;
+	}
+
+	.alignfull {
+		width: 100vw;
+		position: relative;
+		left: 50%;
+		margin-left: -50vw;
+	}
+
+	/* ---------- Blocks ---------- */
+	blockquote {
+		margin: 2.5em 0;
+		padding: 20px;
+		border-left: 4px solid $blue;
+		background: #f9f9f9;
+		border-radius: 4px;
+		font-style: italic;
+	}
+
+	pre,
+	code {
+		display: block;
+		padding: 10px;
+		margin-bottom: 1.5em;
+		font-family: 'Courier New', monospace;
+		background: #f4f4f4;
+		border-radius: 4px;
+		overflow-x: auto;
+	}
+
+	table {
+		width: 100%;
+		margin-bottom: 2em;
+		border-collapse: collapse;
+
+		th,
+		td {
+			padding: 10px;
+			border: 1px solid #ccc;
+			text-align: left;
+		}
+
+		tr:nth-child(even) {
+			background: #f9f9f9;
+		}
+	}
+
+	.wp-block-gallery {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px;
+		margin-bottom: 2em;
+
+		figure {
+			width: calc(33.333% - 10px);
+			margin: 0;
+		}
+	}
+
+	.wp-block-button {
+		margin: 2em 0;
+
+		&__link {
+			display: inline-block;
+			padding: 12px 24px;
+			background: $blue;
+			color: #fff;
+			border-radius: 4px;
+			transition: background 0.3s;
+
+			&:hover {
+				background: darken($blue, 10%);
+			}
+		}
+	}
+}
+
+/* ==================================================
+   FOOTER / SHARE
+================================================== */
+
+.l-single-footer {
+	display: flex;
+	flex-direction: column-reverse;
+	gap: 36px;
+	margin-top: 32px;
+	padding: 11px 25px 7px 18px;
+	border-top: 2px solid red;
+
+	@media (min-width: $lg) {
+		flex-direction: row;
+		justify-content: space-between;
+		padding: 24px 0 28px;
+	}
+}
+
+.m-share {
+	display: flex;
+	align-items: center;
+	margin: 0 auto;
+
+	&__title {
+		font-size: rem(14px);
+		// font-weight: 600;
+		color: #fff;
+
+		@media (min-width: $lg) {
+			font-size: rem(16px);
+		}
+	}
+
+	&__wrapper {
+		display: flex;
+		align-items: center;
+		gap: 11px;
+		margin-left: 17px;
+
+		@media (min-width: $lg) {
+			gap: 20px;
+		}
+
+		a {
+			display: flex;
+		}
+
+		img {
+			height: 18px;
+			@media (min-width: $lg) {
+				height: 24px;
+			}
+		}
+	}
+}
+
+/* ==================================================
+   POST ICONS
+================================================== */
+
+.post-icons {
+	display: flex;
+	gap: 15px;
+	margin-left: auto;
+	padding-right: 16px;
+}
+
+.post-views {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 7px;
+	background: transparent;
+	border: 0;
+	font-size: 13px;
+
+	.post-views-icon,
+	.post-views-label {
+		display: none !important;
+	}
+
+	svg {
+		height: 20px;
+		width: auto;
+		fill: #d5121e;
+	}
+
+	span {
+		color: #fff;
+		min-width: 10px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+}
+
+.post-date {
+	background: #000;
+	color: $white;
+	margin-bottom: 16px;
+	@media (min-width: $lg) {
+		margin-bottom: 0;
+	}
+
+	img {
+		width: 16px;
+		height: auto;
+		border-radius: 0;
+	}
+}
+
+//
+
+.tag {
+	display: inline-flex;
+	align-items: center;
+	font-size: 13px;
+	gap: 8px;
+	line-height: 1;
+}
+
+.heart-this-wrap {
+	width: fit-content !important;
+}
+
+.heart-this-wrap .heart-this span {
+	margin-left: -11px !important;
+	position: relative;
+	top: 1px;
+	color: #fff;
+}

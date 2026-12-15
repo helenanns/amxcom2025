@@ -1,0 +1,103 @@
+.m-button {
+	position: relative;
+
+ 	a {
+		display: block;
+		background-color: #d5121e;
+		color: #fff;
+		text-transform: uppercase;
+		text-align: center;
+		padding: 3.15vw 5.1vw 3vw;
+		position: relative;
+		text-decoration: none;
+		transition: background-color 0.3s ease;
+		clip-path: polygon(0px 0, calc(100% - 10px) 0, 100% 18%, 100% 100%, 10px 100%, 0 82%);
+		clip-path: polygon(0px 0, calc(100% - 2.48vw) 0, 100% 18%, 100% 100%, 2.48vw 100%, 0 82%);
+		font-size: rem(15px);
+		font-size: 4.04vw;
+		font-weight: 400;
+		line-height: 1.2;
+		letter-spacing: .08em;
+		margin: 0 auto;
+    z-index: 1;
+		background-image: linear-gradient(-97deg, #ff2336 0%, #a80308 100%);
+
+		&:after {
+			content: "";
+			display: block;
+			position: absolute;
+			top: 0;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			background: #000;
+			opacity: 0.43;
+			mix-blend-mode: multiply;
+			z-index: 1;
+			height: 79%;
+			margin: auto;
+			filter: blur(3px);
+			width: 102%;
+			left: -1%;
+			transition: 0.3s ease-in-out;
+		}
+
+		&:hover{
+			&:after {
+				opacity: 0.1;
+			}
+		}
+
+		@media (min-width: $lg) {
+			font-size: vw(21.83, 1920);
+			padding: 0.63vw 1.88vw;
+			padding: vw(18, 1920) vw(46, 1920) vw(15, 1920);
+			clip-path: polygon(0px 0, calc(100% - 10px) 0, 100% 18%, 100% 100%, 10px 100%, 0 82%);
+			font-weight: 500;
+		}
+
+		@media (min-width: $xl) {
+			font-size: rem(21.83px);
+			padding: 18px 46px 15px;
+			clip-path: polygon(0px 0, calc(100% - 16px) 0, 100% 18%, 100% 100%, 16px 100%, 0 82%);
+		}
+	}
+
+	&:after{
+		content: "";
+		display: block;
+		position: absolute;
+		right: 0;
+		bottom: 0;
+		z-index: -1;
+	  background-image: -webkit-linear-gradient(-97deg, #3a3a3a 12%, #111111 77%);
+    display: block;
+    content: "";
+    z-index: 0;
+		height: calc(100% - vw(27px, $lg));
+    width: calc(100% + vw(34px, $lg));
+		left: vw(-17px, $lg);
+		top: vw(13px, $lg);
+		clip-path: polygon(vw(25, 1080) 0, 100% 0px, 100% calc(100% - vw(22, 1080)), calc(100% - vw(28, 1080)) 100%, 0 100%, 0 vw(28, 1080));	
+
+		@media (min-width: $lg) {
+			height: calc(100% - vw(14, 1920));
+			width: calc(100% + vw(17, 1920));
+			left: - vw(9, 1920);
+			top: vw(7, 1920);
+			clip-path: polygon(16px 0, 100% 0, 100% calc(100% - vw(18, 1920)), calc(100% - vw(16, 1920)) 100%, 0 100%, 0 vw(18, 1920));
+		}
+	}
+
+	span {
+		position: relative;
+		z-index: 3;
+	}
+
+	&.md span{
+		max-width: vw(584, 1080);
+		display: block;
+    margin: 0 auto;
+	}
+
+}

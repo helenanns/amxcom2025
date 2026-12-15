@@ -1,0 +1,555 @@
+.m-videos {
+  display: flex;
+  flex-direction: column; 
+  color: #fff;
+
+  @media (min-width: $lg) {
+    background-color: #85060d;
+    position: relative;
+    background-image: url('../img/videos/video-bg-desktop.jpg');
+    background-size: contain;
+  }
+
+  .m-videos-bg1 { 
+    img {
+      width: 100vw;
+    }
+
+    @media (min-width: $lg) {
+      position: absolute;
+      margin-top: - vw(307, 1920);
+    }
+  }
+
+  .m-video-container {
+    padding: 0 vw(90, 1080);
+
+    @media (min-width: $lg) {
+      padding: 0;
+    }
+  }
+
+  .m-video-wrapper {
+
+    @media (min-width: $lg) {
+      display: flex;
+      justify-content: space-between;
+      max-width: vw(1122, 1920);
+      width: 100%;
+      margin: 0 auto;
+
+      &:first-of-type {
+        padding-top: vw(63, 1920);
+      }
+    }
+
+    @media (min-width: $xl) {
+      max-width: 1122px;
+      &:first-of-type {
+        padding-top: 63px;
+      }
+    }
+  }
+
+  .title {
+    font-size: 42px;
+    font-weight: 900;
+    line-height: 1;
+    color: #000;
+    text-transform: none;
+    font-size: vw(128.79, 1080);
+    width: fit-content;
+    margin-top: - vw(84, 1080);
+
+    @media (min-width: $lg) {
+      font-size: vw(61.46, 1920);
+      margin-top: 0;
+      line-height: 1.3;
+    }
+
+    @media (min-width: $xl) {
+      font-size: 61.46px;
+    }
+
+    span {
+      position: relative;
+      z-index: 2;
+      font-weight: 700;
+      padding-left: vw(13, 1080);
+      padding-right: vw(8, 1080);
+      display: block;
+      width: fit-content;
+      min-width: 100%;
+
+      @media (min-width: $lg) {
+        padding-left: vw(7, 1920);
+      }
+
+      @media (min-width: $xl) {
+        padding-left: 7px;
+      }
+
+      &:before {
+        content: "";
+        display: block;
+        background: #fff;
+        position: absolute;
+        left: 0;
+        width: 100%;
+        height: calc(100% - vw(44, 1080));
+        z-index: -1;
+        bottom: vw(4, 1080);
+        margin: auto;
+
+        @media (min-width: $lg) {
+          height: calc(100% - vw(40, 1920));
+          width: calc(100% - vw(12, 1920));
+          bottom: 11px;
+        }
+
+        @media (min-width: $xl) {
+          height: calc(100% - 40px);
+          width: calc(100% - 12px);
+          bottom: 11px;
+        }
+      }
+
+      &:nth-child(2) {
+        margin-top: - vw(14, 1080);
+
+        @media (min-width: $lg) {
+          margin-top: - vw(24, 1920);
+        }
+
+        @media (min-width: $xl) {
+          margin-top: -24px;
+        }
+
+      }
+    }
+
+  }
+
+  .subtitle {
+    text-transform: uppercase;
+    font-size: vw(128.79, 1080);
+    font-weight: 900;
+    line-height: 1.14;
+    margin-top: vw(13, 1080);
+    padding-left: vw(14, 1080);
+
+    
+    @media (min-width: $lg) {
+      font-size: vw(61, 1920);
+      margin-top: - vw(5, 1920);
+      padding-left: vw(10, 1920);
+      width: vw(436, 1920);
+    }
+
+    @media (min-width: $xl) {
+      font-size: 61px;
+      margin-top: -5px;
+      padding-left: 10px;
+      width: 436px;
+    }
+  }
+
+  .video-bg {
+    background-image: url('../img/videos/video-bg.png');
+    background-size: contain;
+    background-repeat: repeat;
+    margin-top: -1px;
+  }
+
+  .m-videos-banner {
+    background-image: url('../img/videos/video-banner.png');
+    display: flex;
+    align-items: end;
+    background-size: cover;
+    background-size: contain;
+    margin-top: - vw(19, 1080);
+    position: relative;
+
+    @media (min-width: $lg) {
+      align-items: center;
+      background: none;
+    }
+
+    img {
+      margin-top: - vw(-17, 1080);
+      width: vw(588, 1080);
+      height: auto;
+
+      @media (min-width: $lg) {
+        margin-top: 0;
+        width: vw(361, 1920);
+        height: auto;
+        position: relative;
+        right: vw(15, 1920);
+        bottom: inherit;
+        margin-top: - vw(28, 1920);
+      }
+      
+      @media (min-width: $xl) {
+        width: 361px;
+        right: 15px;
+        margin-top: -28px;
+      }
+    }
+
+    .content {
+      font-size: vw(72.91, 1080);
+      line-height: 1.2;
+      color: #000;
+      position: relative;
+      bottom: vw(94, 1080);
+      right: vw(65, 1080);
+        
+      @media (min-width: $lg) {
+        font-size: vw(34.79, 1920);
+        bottom: 0;
+        right: 0;
+        width: vw(246, 1920);
+        position: relative;
+        top: vw(12, 1920);
+        left: vw(29, 1920);
+      }
+
+      @media (min-width: $xl) {
+        font-size: 34.79px;
+        width: 246px;
+        top: 12px;
+        left: 29px;
+      }
+
+      strong {
+        font-family: 'Domaine';
+        font-size: vw(102.88, 1080);
+        color: #fff;
+        line-height: 1.05;
+        font-weight: 900;
+
+        @media (min-width: $lg) {
+          font-size: vw(49, 1920);
+          line-height: 1.05;
+        }
+
+        @media (min-width: $xl) {
+          font-size: 49px;
+        }
+      }
+    }
+  }
+
+  .m-video-content {
+    background-image: url('../img/videos/video-content-bg.png');
+    background-color: #0d0d0d;
+    font-size: vw(50, 1080);
+    padding: vw(241, 1080) vw(145, 1080) vw(207, 1080) vw(153, 1080);
+    box-shadow: 0px vw(8, 1080) vw(60, 1080) 0px rgba(29, 29, 29, 0.58);
+    background-repeat: no-repeat;
+    background-size: 90%;
+    background-position: center 35%;
+    margin-top: - vw(14, 1080);
+    z-index: 2;
+    position: relative;
+
+    @media (min-width: $lg) {
+      font-size: vw(24, 1920);
+      margin: 0 auto;
+      background-color: #0d0d0d;
+      height: 100%;
+      padding: vw(137, 1920)  vw(85, 1920)  vw(68, 1920);
+      background-size: 83%;
+      background-position: 47% 39px;
+      box-shadow: none;
+    }
+
+    @media (min-width: $xl) {
+      font-size: 24px;
+      padding: 137px 85px 68px;
+    }
+
+    p {
+      margin-top: 0;
+    }
+  }
+
+  .m-videos-carousel {
+
+    @media (min-width: $lg) {
+      background-color: #0d0d0d;
+      background-image: none;
+      height: auto;
+      width: vw(660, 1920);
+      min-width: vw(660, 1920);
+      padding-right: vw(20, 1920);
+      padding-top: vw(55, 1920);
+      position: relative;
+      
+      .swiper-slide {
+        width: vw(307, 1920);
+      }
+
+      .swiper-button-prev:after, .swiper-button-next:after {
+        font-size: vw(18, 1920);
+      }
+
+      .swiper-button-prev {
+          left: - vw(20, 1920);
+      }
+
+      .swiper-button-next {
+          right: - vw(4, 1920);
+      }
+    }
+
+    @media (min-width: $xl) {
+      min-width: 660px;
+      padding-right: 20px;
+      padding-top: 55px;
+
+      .swiper-slide {
+        width: 307px;
+      }
+
+      .swiper-button-prev:after, .swiper-button-next:after {
+        font-size: 18px;
+      }
+
+      .swiper-button-prev {
+          left: -20px;
+      }
+
+      .swiper-button-next {
+          right: 2px;
+      }
+    }
+  }
+
+  .swiper {
+    padding: 0 21vw 8.4vw;
+
+    &:before {
+      content: "";
+      display: block;
+      background-color: #0d0d0d;
+      position: absolute;
+      height: 100%;
+      top: 0;
+      left: 0;
+      right: 0;
+      margin: auto;
+      width: 83.3%;
+      box-shadow: 0px 0.7407407407vw 5.5555555556vw 0px rgba(29, 29, 29, 0.58);
+
+      @media (min-width: $lg) {
+        box-shadow: none;
+      }
+    }
+
+    @media (min-width: $lg) {
+      padding: 0 0 vw(58, 1920) 0;
+      max-width: vw(614, 1920);
+    }
+
+    @media (min-width: $xl) {
+      padding-bottom: 58px;
+      max-width: 614px;
+    }
+
+  }
+
+  .swiper-pagination {
+    .swiper-pagination-bullet {
+      background-color: #fff;
+    }
+    .swiper-pagination-bullet-active {
+      background-color: $red;
+    }
+
+    @media (min-width: $lg) {
+      bottom: vw(21, 1920);
+    }
+
+    @media (min-width: $xl) {
+      bottom: 21px;
+    }
+  }
+
+  &-card {
+    aspect-ratio: 9 / 16;
+    border-radius: 1vw;
+    overflow: hidden;
+
+    img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      transition: .35s ease-out;
+    }
+
+    @media (min-width: $lg) {
+      border-radius: vw(10, 1920);
+    }
+
+    @media (min-width: $xl) {
+      border-radius: 10px;
+    }
+  }
+
+  .m-videos-list {
+    padding-top: vw(32, 1080);
+    padding-bottom: vw(78, 1080);
+    position: relative;
+
+    @media (min-width: $lg) {
+      padding-top: vw(40, 1920);
+      padding-bottom: 0;
+    }
+
+    @media (min-width: $xl) {
+      padding-top: 40px;
+    }
+    
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: vw(60, 1080);
+
+      &:before {
+        content: "";
+        display: block;
+        background-color: #0d0d0d;
+        position: absolute;
+        height: 100%;
+        top: 0;
+        left: 0;
+        right: 0;
+        margin: auto;
+        width: 83.3%;
+        box-shadow: 0px 0.7407407407vw 5.5555555556vw 0px rgba(29, 29, 29, 0.58);
+        z-index: 4;
+
+        @media (min-width: $lg) {
+          width: vw(1122, 1920);
+          height: 93%;
+          box-shadow: none;
+        }
+        
+        @media (min-width: $xl) {
+          width: 1122px
+        }
+      }
+
+      @media (min-width: $lg) {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: vw(22, 1920);
+        margin: 0 auto;
+        max-width: vw(904, 1920);
+      }
+
+      @media (min-width: $xl) {
+        gap: 22px;
+        max-width: 904px;
+      }
+    }
+
+    li {
+      background-color: #fff;
+      color: #000;
+      padding: 6.1vw vw(82, 1080) vw(73, 1080) vw(94, 1080);
+      display: flex;
+      align-items: center;
+      font-size: vw(55, 1080);
+      gap: vw(86, 1080);
+      line-height: 1.1;
+      margin: auto;
+      width: 87.2%;
+      position: relative;
+      left: - vw(4, 1080);
+      z-index: 5;
+
+      @media (min-width: $lg) {
+        font-size: vw(24, 1920);
+        gap: vw(41, 1920);
+        width: 100%;
+        height: 100%;
+        padding: vw(35, 1920) vw(42, 1920) vw(35, 1920) vw(40, 1920);
+        left: 0;
+      }
+
+      @media (min-width: $xl) {
+        font-size: 24px;
+        padding: 35px 42px 35px 40px;
+        gap: 41px;
+      }
+
+      .m-videos-list-icon {
+        display: flex;
+        img {
+          height: auto;
+          max-height: vw(139, 1080);
+
+          @media (min-width: $lg) {
+            max-height: vw(63, 1920);
+          }
+          @media (min-width: $xl) {
+            max-height: 63px;
+          }
+        }
+      }
+
+      // .m-videos-list-content { 
+      //   @media (min-width: $xl) {
+      //     max-width: 200px;
+      //   }
+      // }
+
+      &:nth-child(2n){
+        flex-direction: row-reverse;
+      }
+    }
+
+    .m-button {
+      max-width: 71%;
+      margin: vw(90, 1080) auto 0;
+      z-index: 5;
+      position: relative;
+
+      a {
+        padding: 3.15vw 4vw 3vw;
+
+        @media (min-width: $lg) {
+          padding: vw(17, 1920) vw(22, 1920) vw(15, 1920);
+          font-size: vw(21.5, 1920);
+          line-height: 1.3;
+          letter-spacing: .05em;
+        }
+
+
+        @media (min-width: $xl) {
+          padding: 17px 22px 15px;
+          font-size: 21.5px;
+        }
+      }
+
+      @media (min-width: $lg) {
+        margin-top: vw(50, 1920);
+        max-width: vw(383, 1920);
+      }
+
+      @media (min-width: $xl) {
+        margin-top: 50px;
+        max-width: 383px;
+      }
+    }
+  }
+
+  .m-videos-footer {
+    margin-top: - vw(96, 1080);
+    z-index: 3;
+  }
+
+}

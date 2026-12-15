@@ -1,0 +1,15 @@
+.container {
+	width: 100%;
+	margin: 0 auto;
+	padding: 0 9.07vw;
+	
+	@media (min-width: $lg) {
+		max-width: 60.2vw;
+		margin: 0 auto;
+		padding: 0;
+	}
+
+	@media (min-width: $xl) {
+		max-width: 1159px;	
+	}
+} 

@@ -1,0 +1,166 @@
+.m-depoimentos {
+  padding-top: vw(461, 1080);
+  margin-top: - vw(331, 1080);
+  padding-bottom: vw(87, 1080);
+  position: relative;
+  z-index: 2;
+  background-image: url('../img/depoimentos-bg-mobile.jpg');
+  clip-path: polygon(0 8.3%, 100% 0%, 100% 100%, 0% 100%);
+  background-size: cover;
+
+  @media (min-width: $lg) {
+    padding-top: vw(384, 1920);
+    margin-top: - vw(313, 1920);
+    background-image: url('../img/depoimentos-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    clip-path: polygon(0 15.6%, 100% 0%, 100% 100%, 0% 100%);
+  }
+  
+  @media (min-width: $xl) {
+    margin-top: -313px;
+    padding-top: 384px;
+  }
+
+  .container {
+    position: relative;
+  }
+
+  .m-depoimentos-title, 
+  .m-depoimentos-subtitle {
+    color: #fff;
+    text-align: center;
+    text-transform: uppercase;
+  }
+
+  .m-depoimentos-wrapper-titles {
+    margin: 0 auto vw(87, 1080);
+    width: 83.3%;
+
+    @media (min-width: $lg) {
+      width: vw(1122, 1920);
+      margin-bottom: vw(75, 1920);
+    }
+
+    @media (min-width: $xl) {
+      width: 1122px;
+      margin-bottom: 75px;
+    }
+  }
+  
+  .m-depoimentos-title {
+    font-size: vw(77.25, 1080);
+    font-weight: 500;
+    letter-spacing: 0.08em;    
+    position: relative;
+    left: 5px;
+
+    @media (min-width: $lg) {
+      font-size: vw(46, 1920);
+      left: 0;
+    }
+
+    @media (min-width: $xl) {
+      font-size: 46px;
+    }
+  }
+
+  .m-depoimentos-subtitle {
+    font-size: vw(102.56, 1080);
+    letter-spacing: 0.02em;
+    line-height: 1;
+    margin-top: vw(3, 1080);
+    position: relative;
+
+    @media (min-width: $lg) {
+      font-size: vw(61, 1920);
+    }
+    
+    @media (min-width: $xl) {
+      font-size: 61px;
+    }
+
+    &:after {
+      position: absolute;
+      bottom: - vw(5, 1080);
+      content: '';
+      width: vw(807, 1080);
+      height: vw(59, 1080);
+      background: $red;
+      left: 0;
+      right: 0;
+      margin: 0 auto;
+      z-index: -1;
+
+      @media (min-width: $lg) {
+        height: vw(37, 1920);
+        width: vw(1020, 1920);
+      }
+
+      @media (min-width: $xl) {
+        height: 37px;
+        width: 1020px;
+      }
+
+    }
+  }
+
+  .m-depoimentos-card {
+    display: block;
+    aspect-ratio: 9 / 16;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+  }
+
+
+  .m-depoimentos-carousel{
+    @media (min-width: $lg) {
+      max-width: 58.5vw;
+      margin: 0 auto;
+      padding: 0;
+      position: relative;
+    }
+
+    @media (min-width: $xl) {
+      max-width: 1159px;	
+    }
+  }
+
+  .swiper {
+    padding: 0 0 8.4vw;
+    overflow: visible;
+
+    @media (min-width: $lg) {
+      padding-bottom: vw(58, 1920);
+      overflow: hidden;
+    }
+
+    @media (min-width: $xl) {
+      padding-bottom: 58px;
+    }
+
+    .swiper-slide {
+      width: vw(674, 1080);
+
+      @media (min-width: $lg) {
+        width: vw(400, 1920);
+      }
+
+      @media (min-width: $xl) {
+        width: 400px;
+      }
+    }
+  }
+
+  .swiper-pagination {
+    @media (min-width: $lg) {
+      bottom: vw(21, 1920);
+    }
+
+    @media (min-width: $xl) {
+      bottom: 21px;
+    }
+  }
+
+}

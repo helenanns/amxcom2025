@@ -1,0 +1,38 @@
+@import "./resets";
+
+.hidden {
+	display: none !important;
+}
+
+.overflow-hidden {
+	overflow: hidden;
+}
+
+.position-relative {
+	position: relative;
+}
+
+.desktop-none{
+	@media (min-width: $lg) {
+		display: none!important;
+	}
+}
+
+.mobile-none{
+	display: none!important;
+	@media (min-width: $lg) {
+		display: flex!important;
+	}
+}
+
+.relative {
+	position: relative;
+}
+
+.red {
+	color: #d6121e;
+}
+
+.upppercase {
+	text-transform: uppercase;
+}

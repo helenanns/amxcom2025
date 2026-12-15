@@ -1,0 +1,44 @@
+.m-share {
+	display: flex;
+
+	.m-share__title {
+		font-size: rem(14px);
+		font-weight: 600;
+		line-height: 1;
+
+		@media (min-width: $lg) {
+			font-size: rem(19px);
+		}
+	}
+
+	.m-share__wrapper {
+		display: flex;
+		justify-content: center;
+		margin-left: 27px;
+		gap: 16px;
+		
+		@media (min-width: $lg) {
+			gap: 20px;
+		}
+
+		li{
+			display: flex;
+		}
+
+		a {
+			display: flex;
+		}
+
+		svg {
+			height: 24px;
+			fill: $blue;
+		}
+
+		img {
+			@media (max-width: $lg) {
+				max-height: 22px;
+				width: auto;
+			}
+		}
+	}
+}
