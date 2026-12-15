@@ -5,33 +5,36 @@ function head_content()
 {
 	global $theme_uri;
 
+	$default_image = get_template_directory_uri() . '/assets/img/og-default.jpg';
+	$og_image = $default_image;
+	$title = trim(wp_get_document_title());
 
-    $default_image = get_template_directory_uri() . '/assets/img/og-default.jpg'; 
-    $og_image = $default_image;
+	if (is_front_page()) {
+		$title = get_bloginfo('name');
+	}
 
+	if (is_singular() && !is_front_page()) {
+		$description = wp_strip_all_tags(get_the_excerpt());
 
-    if (is_singular() && !is_front_page()) {
-        $description = wp_strip_all_tags(get_the_excerpt());
+		if (has_post_thumbnail()) {
+			$og_image = get_the_post_thumbnail_url(get_queried_object_id(), 'full');
+		}
+	} elseif (is_home()) {
+		$title = 'Blog AMXCOM | Tecnologia, Inovação e Negócios.';
+		$description =
+			'Conheça o blog da AMXCOM, Hub de Inovação e Marketing. Conteúdos sobre branding, marketing estratégico, design, comunicação, embalagens e inovação para empresas.';
+	} else {
+		$description = get_bloginfo('description');
+	}
 
-        if(has_post_thumbnail()) {
-            $og_image = get_the_post_thumbnail_url(get_queried_object_id(), 'full');
-        }
-    } else {
-        $description = get_bloginfo('description');
-    }
+	$description = trim(wp_strip_all_tags($description));
+	if (empty($description)) {
+		$description =
+			'AMXCOM cria marcas fortes, estratégias digitais, embalagens, sites, vídeos e experiências para gerar resultados reais.';
+	}
 
-    $description = trim(wp_strip_all_tags($description));
-    if (empty($description)) {
-        $description = 'AMXCOM cria marcas fortes, estratégias digitais, embalagens, sites, vídeos e experiências para gerar resultados reais.';
-    }
-
-    $canonical = esc_url(home_url(add_query_arg(null, null)));
-    $title = trim(wp_get_document_title());
-
-    if (is_front_page() ) {
-        $title = get_bloginfo('name');
-    }
-?>
+	$canonical = esc_url(home_url(add_query_arg(null, null)));
+	?>
 
     <link rel="preload" as="image" href="https://amxcom.com.br/wp-content/uploads/2026/12/banner-principal-mobile-amxcom.jpg" media="(max-width: 1023px)">
     <link rel="preload" href="<?php echo get_template_directory_uri(); ?>/assets/fonts/barlow/barlow-v13-latin-regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
@@ -55,11 +58,15 @@ function head_content()
     <meta property="og:title" content="<?php echo esc_attr($title); ?>" />
     <meta property="og:description" content="<?php echo esc_attr($description); ?>" />
     <meta property="og:url" content="<?php echo esc_url($canonical); ?>" />
-    <meta property="og:type" content="<?php echo (is_singular() && !is_front_page()) ? 'article' : 'website'; ?>" />
+    <meta property="og:type" content="<?php echo is_singular() && !is_front_page()
+        ? 'article'
+        : 'website'; ?>" />
     <meta property="og:site_name" content="<?php echo esc_attr(get_bloginfo('name')); ?>" />
     <meta property="og:image" content="<?php echo esc_url($og_image); ?>" />
     <meta property="og:image:secure_url" content="<?php echo esc_url($og_image); ?>" />
-    <meta property="og:logo" content="<?php echo esc_url(get_template_directory_uri() . '/assets/img/logo.png'); ?>" />
+    <meta property="og:logo" content="<?php echo esc_url(
+        get_template_directory_uri() . '/assets/img/logo.png'
+    ); ?>" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="<?php echo esc_attr($title); ?>" />
@@ -89,4 +96,3 @@ function head_content()
 <?php
 }
 ?>
-

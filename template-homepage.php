@@ -16,8 +16,7 @@ $calltoaction = get_field('calltoaction', 'options');
 ?>
 
 <main class="l-main">
-    <h1 class="hidden"><?= esc_html(
-    	get_bloginfo('name')  ) ?>: estratégia, criatividade e gestão de marketing paa marcas que querem liderar</h1>
+    <h1 class="hidden"><?= esc_html(get_bloginfo('name')) ?>: estratégia, criatividade e gestão de marketing para marcas que querem liderar</h1>
 
     <?php if (!empty($banner_principal)):
     	get_template_part('/template-parts/modules/banners/banner-hero', 'banner-hero', [
