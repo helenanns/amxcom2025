@@ -1,133 +1,114 @@
 <?php
 
-function custom_js()
+function vite_is_dev()
 {
-  if ($GLOBALS["pagenow"] === "wp-login.php" || is_admin()) {
-    return;
-  }
-
-  $theme_uri = get_template_directory_uri();
-  $theme_path = get_template_directory();
-
-  $json_path = $theme_path . "/assets/assets.json";
-
-  if (!file_exists($json_path)) {
-    return;
-  }
-
-  $versions = json_decode(file_get_contents($json_path), true);
-
-  if (!empty($versions["vendor.js"])) {
-    wp_enqueue_script(
-      "vendor",
-      $theme_uri . "/assets/js/" . $versions["vendor.js"],
-      [],
-      null,
-      true
-    );
-  }
-
-  if (!empty($versions["main.js"])) {
-    wp_enqueue_script(
-      "main",
-      $theme_uri . "/assets/js/" . $versions["main.js"],
-      ["vendor"],
-      null,
-      true
-    );
-  }
+	$fp = @fsockopen('127.0.0.1', 5173, $errno, $errstr, 0.2);
+	if ($fp) {
+		fclose($fp);
+		return true;
+	}
+	return false;
 }
-add_action("wp_enqueue_scripts", "custom_js");
 
-function custom_css()
+function vite_dev_server()
 {
-  if ($GLOBALS["pagenow"] === "wp-login.php" || is_admin()) {
-    return;
-  }
-
-  $theme_uri = get_template_directory_uri();
-  $theme_path = get_template_directory();
-  $json_path = $theme_path . "/assets/assets.json";
-
-  if (!file_exists($json_path)) {
-    return;
-  }
-
-  $versions = json_decode(file_get_contents($json_path), true);
-
-  wp_enqueue_style(
-    "fonts-css",
-    $theme_uri . "/assets/fonts/style.css",
-    [],
-    null
-  );
-
-  wp_enqueue_style(
-    "vendor-css",
-    $theme_uri . "/assets/css/vendor.css",
-    [],
-    null
-  );
-
-  if (!empty($versions["main.css"])) {
-    wp_enqueue_style(
-      "main-css",
-      $theme_uri . "/assets/css/" . $versions["main.css"],
-      [],
-      null
-    );
-  }
-
-  if (
-    is_page_template("template-homepage.php") &&
-    !empty($versions["home.css"])
-  ) {
-    wp_enqueue_style(
-      "home-css",
-      $theme_uri . "/assets/css/" . $versions["home.css"],
-      [],
-      null
-    );
-  }
-
-  if (is_404() && !empty($versions["page404.css"])) {
-    wp_enqueue_style(
-      "page404-css",
-      $theme_uri . "/assets/css/" . $versions["page404.css"],
-      [],
-      null
-    );
-  }
-
-  if (is_single() && !empty($versions["single.css"])) {
-    wp_enqueue_style(
-      "single-css",
-      $theme_uri . "/assets/css/" . $versions["single.css"],
-      [],
-      null
-    );
-  }
-
-  if (is_home() && !empty($versions["blog.css"])) {
-    wp_enqueue_style(
-      "blog-css",
-      $theme_uri . "/assets/css/" . $versions["blog.css"],
-      [],
-      null
-    );
-  }
-
-  if (
-    is_page() &&
-    !is_page_template("template-homepage.php") &&
-    !empty($versions["page.css"])
-  ) {
-    wp_enqueue_style(
-      "page-css",
-      $theme_uri . "/assets/css/" . $versions["page.css"],
-      [],
-      null
-    );
-  }
+	return 'http://127.0.0.1:5173';
 }
-add_action("wp_enqueue_scripts", "custom_css");
+
+function vite_manifest()
+{
+	$path = get_template_directory() . '/dist/.vite/manifest.json';
+
+	return file_exists($path) ? json_decode(file_get_contents($path), true) : null;
+}
+
+function vite_enqueue_entry($handle, $entry, $deps = [], $in_footer = true)
+{
+	if (is_admin()) {
+		return;
+	}
+
+	if (vite_is_dev()) {
+		if (!wp_script_is('vite-client', 'enqueued')) {
+			wp_enqueue_script('vite-client', vite_dev_server() . '/@vite/client', [], null, false);
+		}
+
+		wp_enqueue_script($handle, vite_dev_server() . '/' . ltrim($entry, '/'), $deps, null, $in_footer);
+		return;
+	}
+
+	$manifest = vite_manifest();
+	if (!$manifest || !isset($manifest[$entry])) {
+		return;
+	}
+
+	$asset = $manifest[$entry];
+
+	if (!empty($asset['file'])) {
+		wp_enqueue_script(
+			$handle,
+			get_template_directory_uri() . '/dist/' . $asset['file'],
+			$deps,
+			null,
+			$in_footer,
+		);
+	}
+
+	if (!empty($asset['css']) && is_array($asset['css'])) {
+		foreach ($asset['css'] as $i => $css) {
+			wp_enqueue_style(
+				$handle . '-css-' . $i,
+				get_template_directory_uri() . '/dist/' . $css,
+				[],
+				null,
+			);
+		}
+	}
+}
+
+add_action('wp_enqueue_scripts', function () {
+	if (is_admin() || $GLOBALS['pagenow'] === 'wp-login.php') {
+		return;
+	}
+
+	vite_enqueue_entry('theme-main', 'src/js/main.js');
+
+	if (is_page_template('template-homepage.php')) {
+		vite_enqueue_entry('theme-home', 'src/js/home.js');
+	}
+
+	if (is_home()) {
+		vite_enqueue_entry('theme-blog', 'src/js/blog.js');
+	}
+
+	if (is_page() && !is_page_template('template-homepage.php')) {
+		vite_enqueue_entry('theme-page', 'src/js/page.js');
+	}
+
+	if (is_single()) {
+		vite_enqueue_entry('theme-single', 'src/js/single.js');
+	}
+
+	if (is_404()) {
+		vite_enqueue_entry('theme-page404', 'src/js/page404.js');
+	}
+
+});
+
+add_filter('script_loader_tag', function ($tag, $handle, $src) {
+	$module_handles = [
+		'vite-client',
+		'theme-main',
+		'theme-home',
+		'theme-blog',
+		'theme-page',
+		'theme-single',
+		'theme-page404',
+	];
+
+	if (in_array($handle, $module_handles, true)) {
+		return '<script type="module" src="' . esc_url($src) . '"></script>';
+	}
+
+	return $tag;
+}, 10, 3);

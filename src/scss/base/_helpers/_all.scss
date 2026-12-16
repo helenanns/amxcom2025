@@ -13,6 +13,7 @@
 }
 
 .desktop-none{
+
 	@media (min-width: $lg) {
 		display: none!important;
 	}
@@ -20,6 +21,7 @@
 
 .mobile-none{
 	display: none!important;
+
 	@media (min-width: $lg) {
 		display: flex!important;
 	}

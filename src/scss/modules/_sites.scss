@@ -1,6 +1,6 @@
 .m-site {
   color: #fff;
-  background-image: url('../img/site-bg.jpg');
+  background-image: url(../../img/site-bg.jpg);
   background-size: contain;
   background-repeat: no-repeat;
   padding-top: vw(323, 1080);
@@ -14,7 +14,7 @@
     background-image: none;
     position: relative;
 
-    &:before {
+    &::before {
       content: "";
       display: block;
       background: #c4c4c4;
@@ -50,6 +50,7 @@
   }
   
   .title {
+
     @media (min-width: $lg) {
       letter-spacing: .25em;
       position: relative;
@@ -220,15 +221,19 @@
         padding-left: vw(4, 1920);
 
         p {
+
           &:first-of-type {
             width: 38%;
+
             @media (min-width: $lg) {
               margin-bottom: vw(36, 1920);
             }
+
             @media (min-width: $xl) {
               margin-bottom: 36px;
             }
           }
+
           &:nth-child(2n) {
             width: 52%;
           }
@@ -248,13 +253,13 @@
   }
 
   .m-site-result {
-    background-image: url('../img/site-box-bg.jpg');
+    background-image: url(../../img/site-box-bg.jpg);
     background-size: 100% auto;
     background-repeat: no-repeat;
     position: relative;
     
     @media (min-width: $lg) {
-      background-image: url('../img/site-box-bg-desktop.jpg');
+      background-image: url(../../img/site-box-bg-desktop.jpg);
       
       .m-site-result-wrapper {
         margin: 0 auto;
@@ -265,6 +270,7 @@
     }
 
     @media (min-width: $xl) {
+
       .m-site-result-wrapper {
         margin: 43px auto 0;
         width: 1121px;
@@ -379,7 +385,7 @@
       gap: vw(80, 1080);
       display: flex;
       flex-direction: column;
-      font-family: "Montserrat", sans-serif;
+      font-family: Montserrat, sans-serif;
       padding-left: vw(28, 1080);
 
       @media (min-width: $lg) {
@@ -389,6 +395,7 @@
         margin-top: vw(47, 1920);
         gap: vw(46, 1920);
       }
+
       @media (min-width: $xl) {
         gap: 16px;
         margin-top: 47px;
@@ -412,7 +419,7 @@
           padding: 0 0 0 18px;
       }
 
-      &:before{
+      &::before{
         content: '';
         display: block;
         background: #d6121e;
@@ -443,7 +450,7 @@
   }
 
   .m-site-button {
-    padding: 0px 14.5vw;
+    padding: 0 14.5vw;
     position: relative;
     z-index: 21;
     top: 18px;
@@ -456,6 +463,7 @@
       
       .m-button {
         width: vw(384, 1920);
+
         span {
           max-width: 100%;
         }

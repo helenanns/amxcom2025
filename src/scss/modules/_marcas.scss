@@ -1,5 +1,5 @@
 .m-marcas {
-  background-image: url(../img/marcas-bg-mobile.png);
+  background-image: url(../../img/marcas-bg-mobile.png);
   background-size: contain;
   background-repeat: no-repeat;
   color: #fff;
@@ -12,7 +12,7 @@
   font-size: vw(55, 1080);
 
   @media (min-width: $lg) {
-    background-image: url(../img/bg-marcas.png);
+    background-image: url(../../img/bg-marcas.png);
     background-size: cover;
     padding-top: vw(317, 1920);
     padding-bottom: 0;
@@ -162,6 +162,7 @@
   }
 
   &-texto2 {
+
     @media (min-width: $lg) {
       width: 56%;
     }
@@ -178,8 +179,8 @@
       max-width: 60.2vw;
       margin: 0 auto;
 
-      &:before,
-      &:after {
+      &::before,
+      &::after {
         content: "";
         position: absolute;
         top: 0;
@@ -216,8 +217,8 @@
       padding-bottom: 58px;
       max-width: 1169px;
 
-      &:before,
-      &:after {
+      &::before,
+      &::after {
         width: 82px;
         margin-top: 35px;
         margin-bottom: 58px;
@@ -242,6 +243,7 @@
     aspect-ratio: 4 / 3;
     border-radius: 1vw;
     overflow: hidden;
+
     a {
       height: 100%;
       width: 100%;
@@ -274,6 +276,7 @@
       padding-top: vw(28, 1920);
       margin-bottom: vw(60, 1920);
     }
+
     @media (min-width: $xl) {
       padding-top: 26px;
       margin-bottom: 60px;
@@ -291,6 +294,7 @@
         gap: 0;
         row-gap: vw(15, 1920);
       }
+
       @media (min-width: $xl) {
         row-gap: 15px;
       }
@@ -353,7 +357,9 @@
       }
 
       &:nth-child(2n) {
+
         @media (min-width: $lg) {
+
           .item-container {
             margin-right: auto;
             margin-left: inherit;
@@ -361,7 +367,9 @@
             max-width: vw(522, 1920);
           }
         }
+
         @media (min-width: $xl) {
+
           .item-container {
             padding: 0 0 0 132px;
             max-width: 522px;
@@ -385,7 +393,7 @@
     }
   }
 
-  &:after {
+  &::after {
     content: "";
     display: block;
     width: 100%;

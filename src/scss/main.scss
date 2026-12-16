@@ -15,7 +15,7 @@ html {
 
 body {
 	background-color: #010102;
-	font-family: 'Barlow', sans-serif;
+	font-family: Barlow, sans-serif;
 	margin: 0;
 }
 
@@ -26,6 +26,7 @@ picture {
 
 [id] {
 	scroll-margin-top: 75px;
+
 	@media (min-width: $lg) {
 		scroll-margin-top: 100px;
 	}
@@ -82,30 +83,37 @@ picture {
 	@media (min-width: $lg) {
 		display: flex;
 		color: #fff;
-		&:after {
+
+		&::after {
 			font-size: vw(40, 1920);
 		}
 	}
+
 	@media (min-width: $xl) {
-		&:after {
+
+		&::after {
 			font-size: 40px;
 		}
 	}
 }
 
 .swiper-button-prev {
+
 	@media (min-width: $lg) {
 		left: - vw(60, 1920);
 	}
+
 	@media (min-width: $xl) {
 		left: -60px;
 	}
 }
 
 .swiper-button-next {
+
 	@media (min-width: $lg) {
 		right: - vw(60, 1920);
 	}
+
 	@media (min-width: $xl) {
 		right: -60px;
 	}
@@ -126,6 +134,7 @@ picture {
 }
 
 div[vw].enabled {
+
 	@media (min-width: $lg) {
 		top: inherit !important;
 		bottom: 40px !important;
@@ -222,6 +231,7 @@ div[vw].enabled {
 }
 
 @keyframes spin {
+
 	to {
 		transform: rotate(360deg);
 	}

@@ -19,19 +19,21 @@
 		position: relative;
 		top: 0;
 
-		&:after,
-		&:before {
+		&::after,
+		&::before {
 			height: 100%;
 			display: block;
 			content: '';
 			background: #fff;
 			position: absolute;
 		}
-		&:before {
+
+		&::before {
 			top: -11px;
 			width: 100%;
 		}
-		&:after {
+
+		&::after {
 			top: 12px;
 			width: 100%;
 			position: relative;

@@ -1,6 +1,6 @@
 # AMXCOM 2025
 
-Tema WordPress para o projeto AMXCOM 2025, desenvolvido como base de front-end com recursos de build em Gulp e suporte a assets versionados.
+Tema WordPress para o projeto AMXCOM 2025, desenvolvido com Vite 7, Sass/SCSS e JavaScript modular.
 
 ## Sobre
 
@@ -18,8 +18,9 @@ Tema WordPress para o projeto AMXCOM 2025, desenvolvido como base de front-end c
 - `functions.php` – Configuração geral do tema e carregamento de arquivos
 - `home.php`, `page.php`, `single.php`, `404.php` – Templates específicos
 - `template-homepage.php` – Template de página inicial personalizada
-- `assets/` – CSS, JS, fontes e manifest de versão
-- `src/` – Código-fonte JS e SCSS
+- `dist/` – CSS, JavaScript, imagens e fontes compilados pelo Vite
+- `src/` – Código-fonte JS, SCSS, imagens e fontes
+- `src/public/` – Assets públicos copiados integralmente para `dist/`
 - `includes/functions/` – Funções do tema, scripts, menus, ACF, post types e queries
 - `template-parts/` – Blocos e componentes de layout reutilizáveis
 
@@ -27,8 +28,8 @@ Tema WordPress para o projeto AMXCOM 2025, desenvolvido como base de front-end c
 
 ### Dependências principais
 
-- Node.js `16.13.2`
-- Gulp `4`
+- Node.js `20` ou superior
+- Vite `7`
 - Sass
 - Babel
 - ESLint / Prettier / Stylelint
@@ -51,18 +52,20 @@ npm run prepare
 
 ### Scripts disponíveis
 
-- `npm run start` – inicia o watcher do Gulp para desenvolvimento
+- `npm run dev` – inicia o servidor Vite com HMR
 - `npm run build` – build de produção
-- `npm run lint` – valida os arquivos JS com ESLint
-- `npm run lint:fix` – corrige problemas de JS automaticamente
+- `npm run lint` – valida JavaScript e SCSS
+- `npm run test:run` – executa os testes Vitest uma vez
+- `npm run format` – formata arquivos suportados
 
 ## Build de assets
 
-O tema carrega CSS e JavaScript usando um arquivo de manifesto `assets/assets.json`.
+O tema carrega CSS e JavaScript usando `dist/.vite/manifest.json`.
 
-- `assets/css/*.css` – estilos compilados e versionados
-- `assets/js/*.js` – scripts compilados e versionados
-- `assets/fonts/style.css` – fontes customizadas
+- `dist/css/*.css` – estilos compilados
+- `dist/js/*.js` – scripts compilados
+- `dist/fonts/` – fontes customizadas
+- `dist/img/` – imagens públicas
 
 Os assets são registrados em `includes/functions/scripts.php` e aplicados apenas no front-end.
 
@@ -70,7 +73,7 @@ Os assets são registrados em `includes/functions/scripts.php` e aplicados apena
 
 1. Edite arquivos JS em `src/js/`.
 2. Edite arquivos SCSS em `src/scss/`.
-3. Rode `npm run start` para gerar os arquivos em `assets/` automaticamente.
+3. Rode `npm run dev` para iniciar o servidor Vite e o HMR.
 4. Verifique alterações no browser.
 
 ## Personalização do tema
@@ -94,8 +97,8 @@ Os assets são registrados em `includes/functions/scripts.php` e aplicados apena
 ## Observações importantes
 
 - O tema depende de arquivos gerados pelo build; se for clonar o projeto, execute `npm install` e `npm run build` antes de testar.
-- Caso altere a construção de assets, atualize o manifest `assets/assets.json`.
-- A pasta `assets/` contém arquivos prontos para deploy, enquanto `src/` contém o código-fonte usado pelo Gulp.
+- Em produção, o tema usa exclusivamente os arquivos em `dist/` e o manifest do Vite.
+- O diretório legado `assets/` deve ser removido somente após uma validação visual completa em WordPress.
 
 ## Contato
 

@@ -1,4 +1,4 @@
-<?php global $theme_uri; ?>
+﻿<?php global $theme_uri; ?>
 
 <header class="m-header">
 
@@ -6,7 +6,7 @@
         <div class="container">
              <a href="/#" class="logo" title="Voltar para a Home">
                 <picture>
-                    <img src="<?= $theme_uri ?>/assets/img/logo.png" width="237" fetchpriority="high" height="219" alt="<?php echo get_bloginfo('name'); ?>">
+                    <img src="<?= $theme_uri ?>/dist/img/logo.png" width="237" fetchpriority="high" height="219" alt="<?php echo get_bloginfo('name'); ?>">
                 </picture>
             </a>
 
@@ -21,10 +21,10 @@
         <div class="container">
             <a href="/#" class="m-header__main__logo" title="Voltar para a Home">
                 <picture>
-                    <img src="<?= $theme_uri ?>/assets/img/logo.png" width="146" fetchpriority="high" height="94" alt="<?php echo get_bloginfo('name'); ?>" data-pagespeed-no-transform>
+                    <img src="<?= $theme_uri ?>/dist/img/logo.png" width="146" fetchpriority="high" height="94" alt="<?php echo get_bloginfo('name'); ?>" data-pagespeed-no-transform>
                 </picture>
             </a>
-            <button class="m-button-hamburger desktop-none JS__toggle-menu" aria-label="Abrir menu de navegação">
+            <button class="m-button-hamburger desktop-none JS__toggle-menu" aria-label="Abrir menu de navegaÃ§Ã£o">
                 <span class="m-button-hamburger-inner"></span>
             </button>
         </div>

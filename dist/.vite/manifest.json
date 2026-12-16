@@ -1,0 +1,230 @@
+{
+  "src/fonts/DomaineDispNar-Extrabold.otf": {
+    "file": "fonts/DomaineDispNar-Extrabold.otf",
+    "src": "src/fonts/DomaineDispNar-Extrabold.otf"
+  },
+  "src/fonts/barlow/barlow-v13-latin-300.woff2": {
+    "file": "fonts/barlow-v13-latin-300.woff2",
+    "src": "src/fonts/barlow/barlow-v13-latin-300.woff2"
+  },
+  "src/fonts/barlow/barlow-v13-latin-300italic.woff2": {
+    "file": "fonts/barlow-v13-latin-300italic.woff2",
+    "src": "src/fonts/barlow/barlow-v13-latin-300italic.woff2"
+  },
+  "src/fonts/barlow/barlow-v13-latin-500.woff2": {
+    "file": "fonts/barlow-v13-latin-500.woff2",
+    "src": "src/fonts/barlow/barlow-v13-latin-500.woff2"
+  },
+  "src/fonts/barlow/barlow-v13-latin-500italic.woff2": {
+    "file": "fonts/barlow-v13-latin-500italic.woff2",
+    "src": "src/fonts/barlow/barlow-v13-latin-500italic.woff2"
+  },
+  "src/fonts/barlow/barlow-v13-latin-600.woff2": {
+    "file": "fonts/barlow-v13-latin-600.woff2",
+    "src": "src/fonts/barlow/barlow-v13-latin-600.woff2"
+  },
+  "src/fonts/barlow/barlow-v13-latin-600italic.woff2": {
+    "file": "fonts/barlow-v13-latin-600italic.woff2",
+    "src": "src/fonts/barlow/barlow-v13-latin-600italic.woff2"
+  },
+  "src/fonts/barlow/barlow-v13-latin-700.woff2": {
+    "file": "fonts/barlow-v13-latin-700.woff2",
+    "src": "src/fonts/barlow/barlow-v13-latin-700.woff2"
+  },
+  "src/fonts/barlow/barlow-v13-latin-700italic.woff2": {
+    "file": "fonts/barlow-v13-latin-700italic.woff2",
+    "src": "src/fonts/barlow/barlow-v13-latin-700italic.woff2"
+  },
+  "src/fonts/barlow/barlow-v13-latin-800.woff2": {
+    "file": "fonts/barlow-v13-latin-800.woff2",
+    "src": "src/fonts/barlow/barlow-v13-latin-800.woff2"
+  },
+  "src/fonts/barlow/barlow-v13-latin-800italic.woff2": {
+    "file": "fonts/barlow-v13-latin-800italic.woff2",
+    "src": "src/fonts/barlow/barlow-v13-latin-800italic.woff2"
+  },
+  "src/fonts/barlow/barlow-v13-latin-italic.woff2": {
+    "file": "fonts/barlow-v13-latin-italic.woff2",
+    "src": "src/fonts/barlow/barlow-v13-latin-italic.woff2"
+  },
+  "src/fonts/barlow/barlow-v13-latin-regular.woff2": {
+    "file": "fonts/barlow-v13-latin-regular.woff2",
+    "src": "src/fonts/barlow/barlow-v13-latin-regular.woff2"
+  },
+  "src/fonts/montserrat/montserrat-v31-latin-700.woff2": {
+    "file": "fonts/montserrat-v31-latin-700.woff2",
+    "src": "src/fonts/montserrat/montserrat-v31-latin-700.woff2"
+  },
+  "src/fonts/montserrat/montserrat-v31-latin-regular.woff2": {
+    "file": "fonts/montserrat-v31-latin-regular.woff2",
+    "src": "src/fonts/montserrat/montserrat-v31-latin-regular.woff2"
+  },
+  "src/fonts/playfair/playfair-display-v40-latin-600.woff2": {
+    "file": "fonts/playfair-display-v40-latin-600.woff2",
+    "src": "src/fonts/playfair/playfair-display-v40-latin-600.woff2"
+  },
+  "src/fonts/playfair/playfair-display-v40-latin-700italic.woff2": {
+    "file": "fonts/playfair-display-v40-latin-700italic.woff2",
+    "src": "src/fonts/playfair/playfair-display-v40-latin-700italic.woff2"
+  },
+  "src/fonts/playfair/playfair-display-v40-latin-800italic.woff2": {
+    "file": "fonts/playfair-display-v40-latin-800italic.woff2",
+    "src": "src/fonts/playfair/playfair-display-v40-latin-800italic.woff2"
+  },
+  "src/fonts/playfair/playfair-display-v40-latin-italic.woff2": {
+    "file": "fonts/playfair-display-v40-latin-italic.woff2",
+    "src": "src/fonts/playfair/playfair-display-v40-latin-italic.woff2"
+  },
+  "src/fonts/playfair/playfair-display-v40-latin-regular.woff2": {
+    "file": "fonts/playfair-display-v40-latin-regular.woff2",
+    "src": "src/fonts/playfair/playfair-display-v40-latin-regular.woff2"
+  },
+  "src/img/bg-marcas.png": {
+    "file": "img/bg-marcas.png",
+    "src": "src/img/bg-marcas.png"
+  },
+  "src/img/depoimentos-bg-mobile.jpg": {
+    "file": "img/depoimentos-bg-mobile.jpg",
+    "src": "src/img/depoimentos-bg-mobile.jpg"
+  },
+  "src/img/depoimentos-bg.jpg": {
+    "file": "img/depoimentos-bg.jpg",
+    "src": "src/img/depoimentos-bg.jpg"
+  },
+  "src/img/marcas-bg-mobile.png": {
+    "file": "img/marcas-bg-mobile.png",
+    "src": "src/img/marcas-bg-mobile.png"
+  },
+  "src/img/posts-bg-desktop.jpg": {
+    "file": "img/posts-bg-desktop.jpg",
+    "src": "src/img/posts-bg-desktop.jpg"
+  },
+  "src/img/posts-bg-mobile.jpg": {
+    "file": "img/posts-bg-mobile.jpg",
+    "src": "src/img/posts-bg-mobile.jpg"
+  },
+  "src/img/posts-bg-top.jpg": {
+    "file": "img/posts-bg-top.jpg",
+    "src": "src/img/posts-bg-top.jpg"
+  },
+  "src/img/site-bg.jpg": {
+    "file": "img/site-bg.jpg",
+    "src": "src/img/site-bg.jpg"
+  },
+  "src/img/site-box-bg-desktop.jpg": {
+    "file": "img/site-box-bg-desktop.jpg",
+    "src": "src/img/site-box-bg-desktop.jpg"
+  },
+  "src/img/site-box-bg.jpg": {
+    "file": "img/site-box-bg.jpg",
+    "src": "src/img/site-box-bg.jpg"
+  },
+  "src/img/videos/video-banner.png": {
+    "file": "img/video-banner.png",
+    "src": "src/img/videos/video-banner.png"
+  },
+  "src/img/videos/video-bg-desktop.jpg": {
+    "file": "img/video-bg-desktop.jpg",
+    "src": "src/img/videos/video-bg-desktop.jpg"
+  },
+  "src/img/videos/video-bg.png": {
+    "file": "img/video-bg.png",
+    "src": "src/img/videos/video-bg.png"
+  },
+  "src/img/videos/video-content-bg.png": {
+    "file": "img/video-content-bg.png",
+    "src": "src/img/videos/video-content-bg.png"
+  },
+  "src/js/blog.js": {
+    "file": "js/blog.js",
+    "name": "blog",
+    "src": "src/js/blog.js",
+    "isEntry": true,
+    "css": [
+      "css/blog.css"
+    ]
+  },
+  "src/js/home.js": {
+    "file": "js/home.js",
+    "name": "home",
+    "src": "src/js/home.js",
+    "isEntry": true,
+    "css": [
+      "css/home.css"
+    ],
+    "assets": [
+      "img/marcas-bg-mobile.png",
+      "img/bg-marcas.png",
+      "img/posts-bg-desktop.jpg",
+      "img/posts-bg-top.jpg",
+      "img/posts-bg-mobile.jpg",
+      "img/site-bg.jpg",
+      "img/site-box-bg.jpg",
+      "img/site-box-bg-desktop.jpg",
+      "img/video-bg-desktop.jpg",
+      "img/video-bg.png",
+      "img/video-banner.png",
+      "img/video-content-bg.png",
+      "img/depoimentos-bg-mobile.jpg",
+      "img/depoimentos-bg.jpg"
+    ]
+  },
+  "src/js/main.js": {
+    "file": "js/main.js",
+    "name": "main",
+    "src": "src/js/main.js",
+    "isEntry": true,
+    "css": [
+      "css/main.css"
+    ],
+    "assets": [
+      "fonts/barlow-v13-latin-300.woff2",
+      "fonts/barlow-v13-latin-300italic.woff2",
+      "fonts/barlow-v13-latin-regular.woff2",
+      "fonts/barlow-v13-latin-italic.woff2",
+      "fonts/barlow-v13-latin-500.woff2",
+      "fonts/barlow-v13-latin-500italic.woff2",
+      "fonts/barlow-v13-latin-600.woff2",
+      "fonts/barlow-v13-latin-600italic.woff2",
+      "fonts/barlow-v13-latin-700.woff2",
+      "fonts/barlow-v13-latin-700italic.woff2",
+      "fonts/barlow-v13-latin-800.woff2",
+      "fonts/barlow-v13-latin-800italic.woff2",
+      "fonts/playfair-display-v40-latin-regular.woff2",
+      "fonts/playfair-display-v40-latin-italic.woff2",
+      "fonts/playfair-display-v40-latin-600.woff2",
+      "fonts/playfair-display-v40-latin-700italic.woff2",
+      "fonts/playfair-display-v40-latin-800italic.woff2",
+      "fonts/DomaineDispNar-Extrabold.otf",
+      "fonts/montserrat-v31-latin-regular.woff2",
+      "fonts/montserrat-v31-latin-700.woff2"
+    ]
+  },
+  "src/js/page.js": {
+    "file": "js/page.js",
+    "name": "page",
+    "src": "src/js/page.js",
+    "isEntry": true,
+    "css": [
+      "css/page.css"
+    ]
+  },
+  "src/js/page404.js": {
+    "file": "js/page404.js",
+    "name": "page404",
+    "src": "src/js/page404.js",
+    "isEntry": true,
+    "css": [
+      "css/page404.css"
+    ]
+  },
+  "src/js/single.js": {
+    "file": "js/single.js",
+    "name": "single",
+    "src": "src/js/single.js",
+    "isEntry": true,
+    "css": [
+      "css/single.css"
+    ]
+  }
+}

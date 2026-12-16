@@ -1,4 +1,4 @@
-<?php 
+﻿<?php 
 global $theme_uri; 
 $fields = @$args['embalagens'];
 $calltoaction = @$args['calltoaction'];
@@ -9,16 +9,16 @@ $calltoaction = @$args['calltoaction'];
 
     <div class="container">
       <h2 class="m-embalagens-title" id="embalagens">
-        EMBALAGEM NÃO É DESIGN.
+        EMBALAGEM NÃƒO Ã‰ DESIGN.
       </h2>
 
       <h3 class="m-embalagens-subtitle">
-        É comunicação silenciosa.
+        Ã‰ comunicaÃ§Ã£o silenciosa.
       </h3> 
     </div>
     
     <div class="m-embalagens-img">
-        <img src="<?= $theme_uri ?>/assets/img/embalagens.png" width="375" height="402" alt="Embalagens criadas pela AMXCOM" loading="lazy">
+        <img src="<?= $theme_uri ?>/dist/img/embalagens.png" width="375" height="402" alt="Embalagens criadas pela AMXCOM" loading="lazy">
     </div>
     
     <div class="m-embalagens-description">
@@ -26,9 +26,9 @@ $calltoaction = @$args['calltoaction'];
     </div>
 
     <div class="m-embalagens-content">
-      <p>Na AMXCOM, tratamos cada embalagem como uma <strong>experiência de marca tangível.</strong></p>
+      <p>Na AMXCOM, tratamos cada embalagem como uma <strong>experiÃªncia de marca tangÃ­vel.</strong></p>
 
-      <p><strong class="red upppercase">Ela é a ponte entre o que o cliente vê e o que ele sente.</strong></p>
+      <p><strong class="red upppercase">Ela Ã© a ponte entre o que o cliente vÃª e o que ele sente.</strong></p>
     </div>
 
     
@@ -60,34 +60,34 @@ $calltoaction = @$args['calltoaction'];
           </div>
         </div>
         <!-- <div class="swiper-pagination"></div> -->
-        <div class="swiper-button-next" aria-label="Botão para próximo slide"></div>
-        <div class="swiper-button-prev" aria-label="Botão para slide anterior"></div>
+        <div class="swiper-button-next" aria-label="BotÃ£o para prÃ³ximo slide"></div>
+        <div class="swiper-button-prev" aria-label="BotÃ£o para slide anterior"></div>
       </div>
     <?php endif; ?>
 
     <ul>
       <li>
         <div class="m-embalagem-item">
-          <div class="m-embalagens-icon"><img src="<?= $theme_uri ?>/assets/img/estrategia.png" alt="Estratégia de comunicação visual" loading="lazy"></div>
-            <div><strong>Estratégia</strong> de comunicação visual do produto</div>
+          <div class="m-embalagens-icon"><img src="<?= $theme_uri ?>/dist/img/estrategia.png" alt="EstratÃ©gia de comunicaÃ§Ã£o visual" loading="lazy"></div>
+            <div><strong>EstratÃ©gia</strong> de comunicaÃ§Ã£o visual do produto</div>
         </div>
       </li>
       <li>
         <div class="m-embalagem-item">
-          <div class="m-embalagens-icon"><img src="<?= $theme_uri ?>/assets/img/ferramentas-de-design.png" alt="Design com propósito" loading="lazy"></div>
-          <div><strong>Design</strong> com propósito e storytelling visual</div>
+          <div class="m-embalagens-icon"><img src="<?= $theme_uri ?>/dist/img/ferramentas-de-design.png" alt="Design com propÃ³sito" loading="lazy"></div>
+          <div><strong>Design</strong> com propÃ³sito e storytelling visual</div>
         </div>
       </li>
       <li>
         <div class="m-embalagem-item">
-          <div class="m-embalagens-icon"><img src="<?= $theme_uri ?>/assets/img/caixa-de-coracao.png" alt="Embalagens comerciais e sustentáveis" loading="lazy"></div>
-            <div>Embalagens <strong>comerciais, premium e sustentáveis</strong></div>
+          <div class="m-embalagens-icon"><img src="<?= $theme_uri ?>/dist/img/caixa-de-coracao.png" alt="Embalagens comerciais e sustentÃ¡veis" loading="lazy"></div>
+            <div>Embalagens <strong>comerciais, premium e sustentÃ¡veis</strong></div>
         </div>
       </li>
       <li>
         <div class="m-embalagem-item">
-          <div class="m-embalagens-icon"><img src="<?= $theme_uri ?>/assets/img/analise.png" alt="Análise de concorrência" loading="lazy"></div>
-            <div><strong>Análise</strong> de concorrência e diferenciação no PDV</div>
+          <div class="m-embalagens-icon"><img src="<?= $theme_uri ?>/dist/img/analise.png" alt="AnÃ¡lise de concorrÃªncia" loading="lazy"></div>
+            <div><strong>AnÃ¡lise</strong> de concorrÃªncia e diferenciaÃ§Ã£o no PDV</div>
         </div>
       </li>
     </ul>
