@@ -1,196 +1,204 @@
 .m-banner-hero {
-	position: relative;
-	background-color: #050505;
-	color: #fff;
-	padding-bottom: 21.4vw;
+  position: relative;
+  background-color: #050505;
+  color: #fff;
+  padding-bottom: 21.4vw;
 
-	@media (min-width: $lg) {
-		padding-bottom: vw(160, 1920);
-	}
+  @media (min-width: $lg) {
+    padding-bottom: vw(160, 1920);
+  }
 
-	@media (min-width: $xl) {
-		padding-bottom: 160px;
-	}
+  @media (min-width: $xl) {
+    padding-bottom: 160px;
+  }
 
-	&__image{ 
-		position: absolute;
-		width: 100%;
+  &__image {
+    position: absolute;
+    width: 100%;
     display: flex;
     justify-content: center;
 
-		picture { 
-			width: 100%; 
-			display: flex;
-    	justify-content: center; 
-		}
+    picture {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
 
-		img { 
-			width: 100%;
-			height: auto;
+    img {
+      width: 100%;
+      height: auto;
 
-			@media (min-width: $xl) {
-				height: auto;
-				min-width: 1920px;
-				width: 100%;
-			}
-		}
-	}
+      @media (min-width: $xl) {
+        height: auto;
+        min-width: 1920px;
+        width: 100%;
+      }
+    }
+  }
 
-	&__content {
-		padding-top: 37.5vw;
+  &__content {
+    padding-top: 37.5vw;
     width: 57.5%;
     line-height: 0.96;
 
-		@media (min-width: $lg) {
-			width: 50%;
-			line-height: 1.05;
-			padding-top: vw(273, 1920);
-			margin-bottom: vw(73, 1920);
-		} 
+    @media (min-width: $lg) {
+      width: 50%;
+      line-height: 1.05;
+      padding-top: vw(273, 1920);
+      margin-bottom: vw(73, 1920);
+    }
 
-		@media (min-width: $xl) {
-			padding-top: 273px;
-			margin-bottom: 73px;
-		}
+    @media (min-width: $xl) {
+      padding-top: 273px;
+      margin-bottom: 73px;
+    }
 
-		h2, h3 {
-			font-size: 8.8vw;
+    .m-banner-hero-title,
+    .m-banner-hero-highlight {
+      font-size: 8.8vw;
 
-			@media (min-width: $lg) {
-				font-size: vw(60, 1920);
-			}
+      @media (min-width: $lg) {
+        font-size: vw(60, 1920);
+      }
 
-			@media (min-width: $xl) {
-				font-size: rem(60px);
-			}
-		}
-	}
+      @media (min-width: $xl) {
+        font-size: rem(60px);
+      }
+    }
+  }
 
-	&-title {
-		margin-bottom: .1em;
-		font-weight: 700;
+  .m-banner-hero-title {
+    font-weight: 700;
     padding-right: 10%;
 
-		@media (min-width: $lg) {
-			margin-bottom: vw(8, 1920);
-			padding-right: 0;
-		}
-		
-		@media (min-width: $xl) {
-			margin-bottom: 8px;
-			padding-right: 0;
-		}
-	}
+    @media (min-width: $lg) {
+      margin-bottom: vw(8, 1920);
+      padding-right: 0;
+    }
 
-	&-highlight {
-		color: $red;
-		font-weight: 600;
-	}
+    @media (min-width: $xl) {
+      margin-bottom: 8px;
+      padding-right: 0;
+    }
+  }
 
-	&__subtitle {
-		font-size: rem(19px);
+  .m-banner-hero-highlight {
+    color: $red;
+    font-weight: 600;
+    margin-top: 0.1em;
+    display: block;
+
+    @media (min-width: $lg) {
+      margin-top: vw(8, 1920);
+    }
+
+    @media (min-width: $xl) {
+      margin-top: 8px;
+    }
+  }
+
+  &__subtitle {
+    font-size: rem(19px);
     text-align: center;
     line-height: 1.15;
     font-weight: 600;
-		margin: 10vw auto 5.4vw;
+    margin: 10vw auto 5.4vw;
     background: #030303;
-		box-shadow: inset 0px 0 23px -19px rgba(255, 255, 255, 1);
+    box-shadow: inset 0px 0 23px -19px rgba(255, 255, 255, 1);
 
-		@media (min-width: $md) {
-			font-size: 5.09vw;
-		}
+    @media (min-width: $md) {
+      font-size: 5.09vw;
+    }
 
-		@media (min-width: $lg) {
-			font-size: vw(30, 1920);
-			max-width: vw(732, 1920);
-			margin: 0 0 vw(18, 1920);
-			box-shadow: none; 
-			background-image: url(../img/hero-subtitle.png);
-			background-position: left;
-		}
+    @media (min-width: $lg) {
+      font-size: vw(30, 1920);
+      max-width: vw(732, 1920);
+      margin: 0 0 vw(18, 1920);
+      box-shadow: none;
+      background-image: url(../img/hero-subtitle.png);
+      background-position: left;
+    }
 
-		@media (min-width: $xl) {
-			font-size: rem(30px);
-			max-width: 732px;
-		}
+    @media (min-width: $xl) {
+      font-size: rem(30px);
+      max-width: 732px;
+    }
 
-		span {
-			display: block;
-			margin: 0 auto;
-			max-width: 307px;
-	    padding: 18px 20px;
+    p {
+      display: block;
+      margin: 0 auto;
+      max-width: 307px;
+      padding: 18px 20px;
 
-			@media (min-width: $md) {
-				max-width: none;
-				padding: 49px 20px;
-			}
+      @media (min-width: $md) {
+        max-width: none;
+        padding: 49px 20px;
+      }
 
-			@media (min-width: $lg) {
-				padding: 0.83vw 1.15vw 1.20vw;
-				padding: vw(16, 1920) vw(22, 1920) vw(23, 1920);
-			}
+      @media (min-width: $lg) {
+        padding: 0.83vw 1.15vw 1.2vw;
+        padding: vw(16, 1920) vw(22, 1920) vw(23, 1920);
+      }
 
-			@media (min-width: $xl) {
-				padding: 16px 22px 23px;
-			}
-		}
+      @media (min-width: $xl) {
+        padding: 16px 22px 23px;
+      }
+    }
+  }
 
-	}
+  &__footer {
+    text-align: center;
+    max-width: 100%;
+    padding: 0 6.7%;
+    display: flex;
+    flex-direction: column;
+    gap: 7.4vw;
+    margin: 0 auto;
+    font-weight: 300;
+    position: relative;
+    z-index: 2;
 
-	&__footer {
-		text-align: center;
-		max-width: 100%;
-		padding: 0 6.7%;
-		display: flex;
-		flex-direction: column;
-		gap: 7.4vw;
-		margin: 0 auto;
-		font-weight: 300;
-		position: relative;
-		z-index: 2;
+    strong {
+      font-weight: 600;
+    }
 
-		strong {
-			font-weight: 600;
-		}
+    @media (min-width: $lg) {
+      text-align: left;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0;
+      padding-top: vw(6, 1920);
+    }
 
-		@media (min-width: $lg) {
-			text-align: left;
-			flex-direction: row;
-			align-items: center;
-			justify-content: space-between;
-			padding: 0;
-			padding-top: vw(6, 1920);
-		}
+    @media (min-width: $xl) {
+      padding-top: 6px;
+    }
+  }
 
-		@media (min-width: $xl) {
-			padding-top: 6px;
-		}
-	}
+  .m-button {
+    @media (min-width: $lg) {
+      max-width: 20vw;
+      margin-right: 0.83vw;
+      margin-right: vw(16, 1920);
+      top: vw(9, 1920);
+    }
 
-	.m-button {
-		@media (min-width: $lg) {
-				max-width: 20vw;
-				margin-right: 0.83vw;
-				margin-right: vw(16, 1920);
-				top: vw(9, 1920);
-		}
+    @media (min-width: $xl) {
+      max-width: 384px;
+      min-width: 384px;
+      margin-right: 16px;
+      top: 9px;
+    }
+  }
 
-		@media (min-width: $xl) {
-			max-width: 384px;
-			min-width: 384px;
-			margin-right: 16px;
-    	top: 9px;
-		}
-	}
-	
-	&-text {
-		p {
-			margin: 0;
-		}
+  &-text {
+    p {
+      margin: 0;
+    }
 
-		@media (min-width: $lg) {
-			max-width: 50%;
-		}
-	}
-
+    @media (min-width: $lg) {
+      max-width: 50%;
+    }
+  }
 }

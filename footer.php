@@ -1,14 +1,13 @@
-<?php global $theme_uri; 
-$facebook    =    get_field('facebook', 'options');
-$instagram   =    get_field('instagram', 'options');
-$linkedin    =    get_field('linkedin', 'options');
-$youtube     =    get_field('youtube', 'options');
-$whatsapp    =    get_field('whatsapp', 'options');
-$telefone    =    get_field('telefone', 'options');
-$email       =    get_field('email', 'options');
+<?php global $theme_uri;
+$facebook = get_field("facebook", "options");
+$instagram = get_field("instagram", "options");
+$linkedin = get_field("linkedin", "options");
+$youtube = get_field("youtube", "options");
+$whatsapp = get_field("whatsapp", "options");
+$telefone = get_field("telefone", "options");
+$email = get_field("email", "options");
 
-$calltoaction = get_field('calltoaction', 'options');
-
+$calltoaction = get_field("calltoaction", "options");
 ?>
 </main>
 
@@ -17,21 +16,21 @@ $calltoaction = get_field('calltoaction', 'options');
     <div class="container">
         
 <a href="<?= home_url() ?>" class="m-header__main__logo" title="Voltar para a Home">
-    <?php if (is_front_page()) : ?>
+    <?php if (is_front_page()): ?>
         <img
             src="<?= $theme_uri ?>/assets/img/logo-footer.png"
             width="146"
             height="94"
-            alt="<?php echo get_bloginfo('name'); ?>"
+            alt="<?php echo get_bloginfo("name"); ?>"
             class="m-footer-logo"
             data-pagespeed-no-transform
         >
-    <?php else : ?>
+    <?php else: ?>
         <img
             src="<?= $theme_uri ?>/assets/img/logo.png"
             width="146"
             height="94"
-            alt="<?php echo get_bloginfo('name'); ?>"
+            alt="<?php echo get_bloginfo("name"); ?>"
             class="m-footer-logo"
             data-pagespeed-no-transform
         >
@@ -41,28 +40,28 @@ $calltoaction = get_field('calltoaction', 'options');
         
         <div class="m-footer-wrapper">
             <ul class="m-footer-social">
-                <?php if ($facebook) : ?>
+                <?php if ($facebook): ?>
                 <li>
                     <a href="<?= $facebook ?>" aria-label="Acessar facebook" target="_blank">
                         <img src="<?= $theme_uri ?>/assets/img/icons/facebook.svg" width="28" height="28" alt="Facebook">
                     </a>
                 </li>
                 <?php endif; ?>
-                <?php if ($instagram) : ?>
+                <?php if ($instagram): ?>
                 <li>
                     <a href="<?= $instagram ?>" aria-label="Acessar instagram" target="_blank">
                         <img src="<?= $theme_uri ?>/assets/img/icons/instagram.svg" width="28" height="28" alt="Instagram">
                     </a>
                 </li>
                 <?php endif; ?>
-                <?php if ($youtube) : ?>
+                <?php if ($youtube): ?>
                 <li>
                     <a href="<?= $youtube ?>" aria-label="Acessar youtube" target="_blank">
                         <img src="<?= $theme_uri ?>/assets/img/icons/youtube.svg" width="28" height="28" alt="YouTube">
                     </a>
                 </li>
                 <?php endif; ?>
-                <?php if ($linkedin) : ?>
+                <?php if ($linkedin): ?>
                 <li>
                     <a href="<?= $linkedin ?>" aria-label="Acessar linkedin" target="_blank">
                         <img src="<?= $theme_uri ?>/assets/img/icons/linkedin.svg" width="28" height="28" alt="LinkedIn">
@@ -71,21 +70,29 @@ $calltoaction = get_field('calltoaction', 'options');
                 <?php endif; ?>
             </ul>
 
-            <div class="m-footer-telefone"><?= $telefone ?: ''; ?></div>
+            <div class="m-footer-telefone"><?= $telefone ?: "" ?></div>
             
-            <div class="m-footer-email"><?= $email ?: ''; ?></div>
+            <div class="m-footer-email"><?= $email ?: "" ?></div>
 
-            <div class="m-footer-endereco">Av Rafael Vitta, 1100 SALA 4 <br> São Domingos, Americana-SP</div>
+            <div class="m-footer-endereco">Av Rafael Vitta, 1100 SALA 4 <br> São Domingos, Americana - SP</div>
         </div>
 
     </div>
 
-    <?php get_template_part('/template-parts/layouts/footer-copyright', 'copyright', []); ?>
+    <?php get_template_part(
+      "/template-parts/layouts/footer-copyright",
+      "copyright",
+      []
+    ); ?>
     
-    <?php  if ($calltoaction) : ?>
-        <?php get_template_part('/template-parts/modules/whatsapp-badge', 'whatsapp', [
-			'whatsapp' => $calltoaction	
-        ]); ?>
+    <?php if ($calltoaction): ?>
+        <?php get_template_part(
+          "/template-parts/modules/whatsapp-badge",
+          "whatsapp",
+          [
+            "whatsapp" => $calltoaction,
+          ]
+        ); ?>
     <?php endif; ?>
 
 </footer>

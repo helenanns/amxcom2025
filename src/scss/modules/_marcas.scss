@@ -29,14 +29,14 @@
     z-index: 2;
   }
 
-  .m-marcas-bg img{
+  .m-marcas-bg img {
     width: auto;
     height: vw(443, 375);
     position: absolute;
     top: 90.5vw;
     left: 22vw;
 
-     @media (min-width: $lg) {
+    @media (min-width: $lg) {
       top: 13.5vw;
       height: 39.8vw;
       left: inherit;
@@ -44,60 +44,61 @@
     }
 
     @media (min-width: $xl) {
-        top: 262px;
-        height: 759px;
-        left: 0;
-        right: -700px;
-        margin: 0 auto;
+      top: 262px;
+      height: 759px;
+      left: 0;
+      right: -700px;
+      margin: 0 auto;
     }
   }
 
   .m-marcas-title {
-		color: $red;
+    color: $red;
     text-transform: uppercase;
     font-weight: 400;
     max-width: 95%;
     margin: 0 auto;
     font-size: vw(118, 1080);
+    margin-bottom: vw(28, 1080);
     line-height: 1;
 
     @media (min-width: $lg) {
+      margin-bottom: vw(27, 1920);
       font-size: vw(60, 1920);
     }
 
     @media (min-width: $xl) {
-      font-size: rem(60px)
+      margin-bottom: 27px;
+      font-size: rem(60px);
     }
-
   }
 
-  .m-marcas-subtitle {
+  .m-marcas-title span {
     font-family: "Playfair Display", serif;
     font-weight: 700;
     font-style: italic;
     font-size: vw(144, 1080);
-    margin-top: -5.6vw;
+    margin-top: - 5.6vw;
     padding-left: 1vw;
-    margin-bottom: vw(28, 1080);
+    color: #fff;
+    display: block;
+    text-transform: none;
 
     @media (min-width: $lg) {
       font-size: vw(60, 1920);
-      margin-top: - vw(10, 1920);
-      margin-bottom: vw(19, 1920);
+      margin-top: - vw(6, 1920);
     }
 
     @media (min-width: $xl) {
       font-size: rem(60px);
-      margin-top: -13px;
-      margin-bottom: 20px;
+      margin-top: -6px;
     }
   }
-  
+
   &-descricao {
     margin: 0 auto vw(180, 1080);
     max-width: 80%;
 
-    
     @media (min-width: $lg) {
       font-size: vw(24, 1920);
       max-width: 44%;
@@ -120,16 +121,29 @@
     p {
       margin: 1.2em 0;
     }
-
     
+    h3 {
+      margin: 1.2em 0;
+      font-size: vw(50, 1080);
+      font-weight: 400;
+    }
+
     @media (min-width: $lg) {
       font-size: vw(24, 1920);
       padding-left: vw(39, 1920);
+
+      h3 {
+        font-size: vw(24, 1920);
+      }
     }
 
     @media (min-width: $xl) {
       font-size: rem(24px);
       padding-left: 39px;
+
+      h3 {          
+        font-size: rem(24px);
+      }
     }
   }
 
@@ -141,7 +155,7 @@
       max-width: 39%;
       margin-bottom: 0;
     }
-    
+
     strong {
       color: $red;
     }
@@ -164,7 +178,6 @@
       max-width: 60.2vw;
       margin: 0 auto;
 
-
       &:before,
       &:after {
         content: "";
@@ -178,7 +191,7 @@
         margin-top: vw(35, 1920);
         margin-bottom: vw(58, 1920);
       }
-      
+
       &::before {
         left: -1px;
         background: linear-gradient(
@@ -190,9 +203,12 @@
 
       &::after {
         right: -1px;
-        background: linear-gradient(to left, #010001 0%, rgba(255, 255, 255, 0) 100%);
+        background: linear-gradient(
+          to left,
+          #010001 0%,
+          rgba(255, 255, 255, 0) 100%
+        );
       }
-
     }
 
     @media (min-width: $xl) {
@@ -213,22 +229,20 @@
       backface-visibility: hidden;
 
       @media (min-width: $lg) {
-        width: vw(540, 1920)
+        width: vw(540, 1920);
       }
-      
+
       @media (min-width: $xl) {
         width: 540px;
       }
     }
   }
 
- 
-  
   &-card {
     aspect-ratio: 4 / 3;
     border-radius: 1vw;
-    overflow: hidden; 
-    a{
+    overflow: hidden;
+    a {
       height: 100%;
       width: 100%;
       display: flex;
@@ -241,7 +255,7 @@
       width: 100%;
       object-fit: cover;
     }
-    
+
     @media (min-width: $lg) {
       border-radius: vw(10, 1920);
     }
@@ -265,21 +279,20 @@
       margin-bottom: 60px;
     }
 
-
     ul {
       display: flex;
       flex-direction: column;
       gap: vw(15, 1080);
 
       @media (min-width: $lg) {
-          display: grid;
-          grid-template-columns: repeat(2, 1fr);
-          list-style: none;
-          gap: 0;
-          row-gap: vw(15, 1920);
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        list-style: none;
+        gap: 0;
+        row-gap: vw(15, 1920);
       }
       @media (min-width: $xl) {
-          row-gap: 15px;
+        row-gap: 15px;
       }
     }
 
@@ -289,7 +302,7 @@
 
       @media (min-width: $lg) {
         background: linear-gradient(90deg, transparent 0%, #0f1111 100%);
-        padding: vw(23,1920) 0 vw(22,1920);
+        padding: vw(23, 1920) 0 vw(22, 1920);
 
         &:nth-child(2n) {
           background: linear-gradient(90deg, #0f1111 0%, transparent 100%);
@@ -307,7 +320,7 @@
         @media (min-width: $lg) {
           min-width: vw(50, 1920);
         }
-        
+
         @media (min-width: $xl) {
           min-width: 50px;
         }
@@ -320,7 +333,7 @@
         font-size: vw(50, 1080);
         line-height: 1.15;
         padding: 0 10vw 0 11.5vw;
-        
+
         @media (min-width: $lg) {
           font-size: vw(24, 1920);
           max-width: vw(753, 1920);
@@ -356,7 +369,6 @@
         }
       }
     }
-
   }
 
   .m-marca-button {
@@ -366,8 +378,8 @@
       max-width: vw(384, 1920);
       margin: 0 auto;
       padding: 0;
-    } 
-    
+    }
+
     @media (min-width: $xl) {
       max-width: 384px;
     }
@@ -389,5 +401,4 @@
       display: none;
     }
   }
-
 }
