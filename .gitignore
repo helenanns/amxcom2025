@@ -1,37 +1,64 @@
+
+# ==========================================
 # Dependencies
+# ==========================================
 node_modules/
 
+# ==========================================
 # Environment variables
+# ==========================================
 .env
 .env.*
 !.env.example
 
+# ==========================================
 # Logs
+# ==========================================
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
+# ==========================================
 # Build and tool caches
+# ==========================================
 .cache/
 .sass-cache/
 .eslintcache
 .stylelintcache
+.phpunit.cache/
+coverage/
+
+# Source maps
 *.map
 
+# ==========================================
+# GitHub Actions / FTP
+# ==========================================
+.ftp-deploy-sync-state.json
+
+# ==========================================
 # Editor and system files
+# ==========================================
 .DS_Store
 Thumbs.db
-
-# Local editor and IDE files
 .idea/
+
 .vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
 
+# ==========================================
 # Temporary and backup files
+# ==========================================
 *.tmp
 *.temp
 *.bak
 *.swp
+*~
+
+# ==========================================
+# Local development
+# ==========================================
+*.local
