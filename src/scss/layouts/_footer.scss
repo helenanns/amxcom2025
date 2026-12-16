@@ -100,6 +100,14 @@
 		}
 	}
 
+	.m-footer-endereco {
+		margin-top: vw(22, 1080);
+
+		@media (min-width: $lg) {
+			margin-top: 15px;
+		}
+	}
+
 	.m-footer-copyright {
 		font-weight: 400;
 		padding: 19.5vw 0 vw(56, 1080);

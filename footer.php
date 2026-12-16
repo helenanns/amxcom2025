@@ -74,6 +74,8 @@ $calltoaction = get_field('calltoaction', 'options');
             <div class="m-footer-telefone"><?= $telefone ?: ''; ?></div>
             
             <div class="m-footer-email"><?= $email ?: ''; ?></div>
+
+            <div class="m-footer-endereco">Av Rafael Vitta, 1100 SALA 4 <br> São Domingos - Americana-SP</div>
         </div>
 
     </div>
