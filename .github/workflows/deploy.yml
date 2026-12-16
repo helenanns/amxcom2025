@@ -63,7 +63,7 @@ jobs:
           local-dir: ./
           server-dir: /www/wp-content/themes/amxcom2025/
 
-          dry-run: true
+          dry-run: false
           dangerous-clean-slate: false
 
           exclude: |
