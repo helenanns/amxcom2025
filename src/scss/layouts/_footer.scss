@@ -26,6 +26,7 @@
     }
 
     @media (min-width: $xl) {
+
       & > .container {
         gap: 86px;
         left: -17px;
@@ -86,6 +87,7 @@
       @media (min-width: $lg) {
         width: vw(44, 1920);
       }
+
       @media (min-width: $xl) {
         width: 44px;
       }
@@ -119,6 +121,7 @@
       color: #000;
       text-decoration: none;
       margin-bottom: 1em;
+
       &:hover {
         text-decoration: underline;
       }

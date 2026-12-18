@@ -1,4 +1,4 @@
-<?php global $theme_uri;
+?<?php global $theme_uri;
 $calltoaction = @$args['calltoaction'];
 ?>
 
@@ -12,8 +12,8 @@ $calltoaction = @$args['calltoaction'];
 
   <picture class="m-site-img">
     <source media="(min-width: 1024px)" 
-    srcset="<?= $theme_uri ?>/assets/img/sites-desktop.png">
-    <img src="<?= $theme_uri ?>/assets/img/sites.png" alt="Ilustração de sites estratégicos da AMXCOM" loading="lazy">
+    srcset="<?= $theme_uri ?>/dist/img/sites-desktop.png">
+    <img src="<?= $theme_uri ?>/dist/img/sites.png" alt="Ilustração de sites estratégicos da AMXCOM" loading="lazy">
   </picture>
 
   <div class="m-site-content">
@@ -35,7 +35,7 @@ $calltoaction = @$args['calltoaction'];
 
     <div class="m-site-result-wrapper">
 
-      <img src="<?= $theme_uri ?>/assets/img/site-image.png" alt="Mão segurando smartphone com página de vendas exibindo a mensagem 'Transformar sua vida e seu negócio'" loading="lazy">
+      <img src="<?= $theme_uri ?>/dist/img/site-image.png" alt="Mão segurando smartphone com página de vendas exibindo a mensagem 'Transformar sua vida e seu negócio'" loading="lazy">
 
       <div class="m-site-result-title-wrapper">
         <span class="m-site-result-title">O resultado?</span>

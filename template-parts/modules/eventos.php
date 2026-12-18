@@ -1,4 +1,4 @@
-<?php global $theme_uri;
+?<?php global $theme_uri;
 $fields = @$args['eventos'];
 $calltoaction = @$args['calltoaction'];
 
@@ -9,7 +9,7 @@ if ($fields):
 <section class="m-eventos" id="eventos">
 
   <div class="m-eventos-wrapper">
-    <img src="<?= $theme_uri ?>/assets/img/favoritos.png" width="146" height="94" alt="" class="m-eventos-bg">
+    <img src="<?= $theme_uri ?>/dist/img/favoritos.png" width="146" height="94" alt="" class="m-eventos-bg">
 
     <div class="container">
       <h2 class="m-eventos-title">Sua marca não deve apenas aparecer.</h2>
@@ -60,31 +60,31 @@ if ($fields):
     <ul class="m-eventos-list">
       <li>
         <div class="m-eventos-item">
-          <div class="m-eventos-icon"><img src="<?= $theme_uri ?>/assets/img/estande-de-feira.png" alt="Planejamento e design de estande" loading="lazy"></div>
+          <div class="m-eventos-icon"><img src="<?= $theme_uri ?>/dist/img/estande-de-feira.png" alt="Planejamento e design de estande" loading="lazy"></div>
           Planejamento e design de estande
         </div>
       </li>
       <li>
         <div class="m-eventos-item">
-          <div class="m-eventos-icon"><img src="<?= $theme_uri ?>/assets/img/megafone.png" alt="Materiais promocionais" loading="lazy"></div>
+          <div class="m-eventos-icon"><img src="<?= $theme_uri ?>/dist/img/megafone.png" alt="Materiais promocionais" loading="lazy"></div>
           Produção e gestão de materiais promocionais
         </div>
       </li>
       <li>
         <div class="m-eventos-item">
-          <div class="m-eventos-icon"><img src="<?= $theme_uri ?>/assets/img/gravacao-de-voz.png" alt="Ativações e experiências sensoriais" loading="lazy"></div>
+          <div class="m-eventos-icon"><img src="<?= $theme_uri ?>/dist/img/gravacao-de-voz.png" alt="Ativações e experiências sensoriais" loading="lazy"></div>
           Ações de ativação e experiências sensoriais
         </div>
       </li>
       <li>
         <div class="m-eventos-item">
-          <div class="m-eventos-icon"><img src="<?= $theme_uri ?>/assets/img/gravacao-de-video.png" alt="Cobertura audiovisual" loading="lazy"></div>
+          <div class="m-eventos-icon"><img src="<?= $theme_uri ?>/dist/img/gravacao-de-video.png" alt="Cobertura audiovisual" loading="lazy"></div>
           Cobertura fotográfica e audiovisual estratégica
         </div>
       </li>
       <li>
         <div class="m-eventos-item">
-          <div class="m-eventos-icon"><img src="<?= $theme_uri ?>/assets/img/calendarios.png" alt="Gestão de eventos" loading="lazy"></div>
+          <div class="m-eventos-icon"><img src="<?= $theme_uri ?>/dist/img/calendarios.png" alt="Gestão de eventos" loading="lazy"></div>
           Gestão de House em Eventos
         </div>
       </li>

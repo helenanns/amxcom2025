@@ -1,4 +1,4 @@
-<?php global $theme_uri;
+?<?php global $theme_uri;
 $facebook = get_field("facebook", "options");
 $instagram = get_field("instagram", "options");
 $linkedin = get_field("linkedin", "options");
@@ -18,7 +18,7 @@ $calltoaction = get_field("calltoaction", "options");
 <a href="<?= home_url() ?>" class="m-header__main__logo" title="Voltar para a Home">
     <?php if (is_front_page()): ?>
         <img
-            src="<?= $theme_uri ?>/assets/img/logo-footer.png"
+            src="<?= $theme_uri ?>/dist/img/logo-footer.png"
             width="146"
             height="94"
             alt="<?php echo get_bloginfo("name"); ?>"
@@ -27,7 +27,7 @@ $calltoaction = get_field("calltoaction", "options");
         >
     <?php else: ?>
         <img
-            src="<?= $theme_uri ?>/assets/img/logo.png"
+            src="<?= $theme_uri ?>/dist/img/logo.png"
             width="146"
             height="94"
             alt="<?php echo get_bloginfo("name"); ?>"
@@ -43,28 +43,28 @@ $calltoaction = get_field("calltoaction", "options");
                 <?php if ($facebook): ?>
                 <li>
                     <a href="<?= $facebook ?>" aria-label="Acessar facebook" target="_blank">
-                        <img src="<?= $theme_uri ?>/assets/img/icons/facebook.svg" width="28" height="28" alt="Facebook">
+                        <img src="<?= $theme_uri ?>/dist/img/icons/facebook.svg" width="28" height="28" alt="Facebook">
                     </a>
                 </li>
                 <?php endif; ?>
                 <?php if ($instagram): ?>
                 <li>
                     <a href="<?= $instagram ?>" aria-label="Acessar instagram" target="_blank">
-                        <img src="<?= $theme_uri ?>/assets/img/icons/instagram.svg" width="28" height="28" alt="Instagram">
+                        <img src="<?= $theme_uri ?>/dist/img/icons/instagram.svg" width="28" height="28" alt="Instagram">
                     </a>
                 </li>
                 <?php endif; ?>
                 <?php if ($youtube): ?>
                 <li>
                     <a href="<?= $youtube ?>" aria-label="Acessar youtube" target="_blank">
-                        <img src="<?= $theme_uri ?>/assets/img/icons/youtube.svg" width="28" height="28" alt="YouTube">
+                        <img src="<?= $theme_uri ?>/dist/img/icons/youtube.svg" width="28" height="28" alt="YouTube">
                     </a>
                 </li>
                 <?php endif; ?>
                 <?php if ($linkedin): ?>
                 <li>
                     <a href="<?= $linkedin ?>" aria-label="Acessar linkedin" target="_blank">
-                        <img src="<?= $theme_uri ?>/assets/img/icons/linkedin.svg" width="28" height="28" alt="LinkedIn">
+                        <img src="<?= $theme_uri ?>/dist/img/icons/linkedin.svg" width="28" height="28" alt="LinkedIn">
                     </a>
                 </li>
                 <?php endif; ?>

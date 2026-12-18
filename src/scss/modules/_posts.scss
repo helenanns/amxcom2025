@@ -7,7 +7,7 @@
   @media (min-width: $lg) {
     padding-top: vw(290, 1920);
     padding-bottom: 0;
-    background-image: url(../img/posts-bg-desktop.jpg);
+    background-image: url(../../img/posts-bg-desktop.jpg);
     background-size: contain;
     background-repeat: no-repeat;
     background-position: 0 15%;
@@ -22,6 +22,7 @@
   }
 
   .m-posts-wrapper {
+
     @media (min-width: $lg) {
       max-width: 60.2vw;
       padding: 0;
@@ -36,7 +37,7 @@
 
   .m-posts-container {
     padding: 22.6vw 13.5vw 5.7vw;
-    background-image: url(../img/posts-bg-top.jpg);
+    background-image: url(../../img/posts-bg-top.jpg);
     background-size: contain;
     background-repeat: no-repeat;
     position: relative;
@@ -47,6 +48,7 @@
       background-image: none;
       padding-left: vw(40, 1920);
     }
+
     @media (min-width: $xl) {
       padding-left: 40px;
     }
@@ -112,6 +114,7 @@
       display: block;
       max-width: 95%;
       font-weight: 700;
+
       @media (min-width: $lg) {
         max-width: 60%;
       }
@@ -119,7 +122,7 @@
   }
 
   .m-posts-img {
-    background-image: url('../img/posts-bg-mobile.jpg');
+    background-image: url(../../img/posts-bg-mobile.jpg);
     background-size: cover;
     padding-top: 9.2vw;
     margin-top: -9.8vw;
@@ -217,10 +220,12 @@
 
       
       &:nth-child(1n) {
+
         @media (min-width: $lg) {
           width: 182px;
           padding-left: 33px;
         }
+
         @media (min-width: $xl) {
           width: vw(185, 1920);
           padding-left: vw(33, 1920);
@@ -228,18 +233,22 @@
       }
       
       &:nth-child(2n) {
+
         @media (min-width: $lg) {
           min-width: vw(238, 1920);
           width: vw(238, 1920);
           padding-left: vw(47, 1920);
         }
+
         @media (min-width: $xl) {
           min-width: 238px;
           width: 238px;
           padding-left: 47px;
         }
+
         .m-post-item{
           flex-direction: row-reverse;
+
           @media (min-width: $lg) {
             flex-direction: column;
           }
@@ -247,6 +256,7 @@
       }
 
       &:nth-child(3n) {
+
         @media (min-width: $lg) {
           min-width: vw(280, 1920);
           width: vw(307, 1920);
@@ -306,7 +316,7 @@
     min-width: vw(186, 1080);
     aspect-ratio: 1;
     position: relative;
-    clip-path: polygon(0px 0, calc(100% - 3vw) 0, 100% 18%, 100% 100%, 3vw 100%, 0 82%);
+    clip-path: polygon(0 0, calc(100% - 3vw) 0, 100% 18%, 100% 100%, 3vw 100%, 0 82%);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -315,14 +325,14 @@
       height: vw(82, 1920);
       width: vw(82, 1920);
       min-width: vw(82, 1920);
-      clip-path: polygon(0px 0, calc(100% - vw(14, 1920)) 0, 100% 18%, 100% 100%, vw(14, 1920) 100%, 0 82%);
+      clip-path: polygon(0 0, calc(100% - vw(14, 1920)) 0, 100% 18%, 100% 100%, vw(14, 1920) 100%, 0 82%);
     }
 
     @media (min-width: $xl) {
       height: 82px;
       width: 82px;
       min-width: 82px;
-      clip-path: polygon(0px 0, calc(100% - 14px) 0, 100% 18%, 100% 100%, 14px 100%, 0 82%);
+      clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 18%, 100% 100%, 14px 100%, 0 82%);
     }
 
     img {

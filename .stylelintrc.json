@@ -1,0 +1,18 @@
+{
+	"extends": ["@wordpress/stylelint-config/scss"],
+	"ignoreFiles": ["dist/**/*.css", "src/fonts/**/*.css"],
+	"rules": {
+		"selector-class-pattern": null,
+		"no-descending-specificity": null,
+		"declaration-block-no-duplicate-properties": null,
+		"scss/selector-no-redundant-nesting-selector": null,
+		"color-named": null,
+		"declaration-block-no-shorthand-property-overrides": null,
+		"scss/no-global-function-names": null,
+		"font-family-no-missing-generic-family-keyword": null,
+		"no-duplicate-selectors": null,
+		"scss/comment-no-empty": null,
+		"no-empty-source": null,
+		"block-no-empty": null
+	}
+}

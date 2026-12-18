@@ -1,4 +1,4 @@
-<?php
+?<?php
 get_header();
 
 if ( have_posts() ) :
@@ -17,7 +17,7 @@ if ( have_posts() ) :
 
         <div class="l-single__infos">
           <span class="tag post-date">
-            <img src="<?= esc_url( $theme_uri ); ?>/assets/img/cronograma.png" alt="<?= esc_attr( get_bloginfo('name') ); ?>">
+            <img src="<?= esc_url( $theme_uri ); ?>/dist/img/cronograma.png" alt="<?= esc_attr( get_bloginfo('name') ); ?>">
             <?php echo esc_html( get_the_date('d/m/Y') ); ?>
           </span>
 
@@ -51,17 +51,17 @@ if ( have_posts() ) :
           <ul class="m-share__wrapper">
             <li>
               <a href="https://www.facebook.com/sharer/sharer.php?u=<?= $post_url ?>" target="_blank" rel="noopener noreferrer" aria-label="Compartilhar no Facebook">
-                <img src="<?= esc_url( $theme_uri ); ?>/assets/img/icons/facebook-176-svgrepo-com.svg" height="18" alt="" role="presentation">
+                <img src="<?= esc_url( $theme_uri ); ?>/dist/img/icons/facebook-176-svgrepo-com.svg" height="18" alt="" role="presentation">
               </a>
             </li>
             <li>
               <a href="https://www.linkedin.com/sharing/share-offsite/?url=<?= $post_url ?>" target="_blank" rel="noopener noreferrer" aria-label="Compartilhar no LinkedIn">
-                <img src="<?= esc_url( $theme_uri ); ?>/assets/img/icons/linkedin-svgrepo-com.svg" height="28" alt="" role="presentation">
+                <img src="<?= esc_url( $theme_uri ); ?>/dist/img/icons/linkedin-svgrepo-com.svg" height="28" alt="" role="presentation">
               </a>
             </li>
             <li>
               <a href="https://api.whatsapp.com/send?text=<?= $post_title ?>%20<?= $post_url ?>" target="_blank" rel="noopener noreferrer" aria-label="Compartilhar no WhatsApp">
-                <img src="<?= esc_url( $theme_uri ); ?>/assets/img/icons/whatsapp-svgrepo-com.svg" height="28" alt="" role="presentation">
+                <img src="<?= esc_url( $theme_uri ); ?>/dist/img/icons/whatsapp-svgrepo-com.svg" height="28" alt="" role="presentation">
               </a>
             </li>
           </ul>
@@ -93,7 +93,7 @@ if ( have_posts() ) :
               </a>
               <div>
                 <p class="mv-title"><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></p>
-                <span class="post-date"><img src="<?= $theme_uri ?>/assets/img/cronograma.png" alt="Data da publicação"> <?php echo get_the_date('d/m/Y'); ?></span>
+                <span class="post-date"><img src="<?= $theme_uri ?>/dist/img/cronograma.png" alt="Data da publicação"> <?php echo get_the_date('d/m/Y'); ?></span>
               </div>
             </div>
           <?php

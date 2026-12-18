@@ -1,4 +1,4 @@
-<?php 
+?<?php 
 global $theme_uri; 
 $calltoaction = @$args['calltoaction'];
 ?>
@@ -23,7 +23,7 @@ $calltoaction = @$args['calltoaction'];
     </div>
 
     <div class="m-posts-img">
-      <img src="<?= $theme_uri ?>/assets/img/celular.png" width="375" height="402" alt="Smartphone com a presença digital da AMXCOM" loading="lazy">
+      <img src="<?= $theme_uri ?>/dist/img/celular.png" width="375" height="402" alt="Smartphone com a presença digital da AMXCOM" loading="lazy">
     </div>
 
     <div class="m-posts-content">
@@ -35,25 +35,25 @@ $calltoaction = @$args['calltoaction'];
     <ul>
       <li>
         <div class="m-post-item">
-          <div class="m-posts-icon"><img src="<?= $theme_uri ?>/assets/img/planejamento.png" alt="Ícone Planejamento Estratégico" loading="lazy"></div>
+          <div class="m-posts-icon"><img src="<?= $theme_uri ?>/dist/img/planejamento.png" alt="Ícone Planejamento Estratégico" loading="lazy"></div>
           Planejamento estratégico de conteúdo
         </div>
       </li>
       <li>
         <div class="m-post-item">
-          <div class="m-posts-icon"><img src="<?= $theme_uri ?>/assets/img/campanha.png" alt="Conexão comercial e campanhas pagas" loading="lazy"></div>
+          <div class="m-posts-icon"><img src="<?= $theme_uri ?>/dist/img/campanha.png" alt="Conexão comercial e campanhas pagas" loading="lazy"></div>
           Conexão direta com o comercial e campanhas pagas
         </div>
       </li>
       <li>
         <div class="m-post-item">
-          <div class="m-posts-icon"><img src="<?= $theme_uri ?>/assets/img/relatorio.png" alt="Relatórios de desempenho" loading="lazy"></div>
+          <div class="m-posts-icon"><img src="<?= $theme_uri ?>/dist/img/relatorio.png" alt="Relatórios de desempenho" loading="lazy"></div>
           Relatórios de performance e indicadores de engajamento e ROI
         </div>
       </li>
       <li>
         <div class="m-post-item">
-          <div class="m-posts-icon"><img src="<?= $theme_uri ?>/assets/img/ajuste-de-contraste.png" alt="Acompanhamento e ajustes contínuos" loading="lazy"></div>
+          <div class="m-posts-icon"><img src="<?= $theme_uri ?>/dist/img/ajuste-de-contraste.png" alt="Acompanhamento e ajustes contínuos" loading="lazy"></div>
           Acompanhamento próximo e ajustes contínuos
         </div>
       </li>

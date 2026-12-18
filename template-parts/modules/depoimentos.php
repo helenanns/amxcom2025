@@ -1,4 +1,4 @@
-<?php 
+?<?php 
 global $theme_uri; 
 $fields = @$args['depoimentos'];
 
@@ -29,7 +29,7 @@ if ($fields):
                       >
                     </div>
                     <button class="lazy-play" aria-label="Tocar vídeo do depoimento">
-                      <?php echo file_get_contents($theme_uri . '/assets/img/icons/play.svg'); ?>
+                      <?php echo file_get_contents($theme_uri . '/dist/img/icons/play.svg'); ?>
                     </button>
                   </div>
                   

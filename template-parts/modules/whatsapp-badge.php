@@ -1,4 +1,4 @@
-<?php 
+?<?php 
 
 $whatsapp  = $args['whatsapp'] ?? '';
 $theme_uri = $theme_uri ?? get_template_directory_uri();
@@ -18,7 +18,7 @@ if($whatsapp) :
   data-value=""
 >
   <img
-    src="<?= esc_url($theme_uri) ?>/assets/img/icons/whatsapp-white.svg"
+    src="<?= esc_url($theme_uri) ?>/dist/img/icons/whatsapp-white.svg"
     width="34"
     height="34"
     alt="Ícone do WhatsApp"

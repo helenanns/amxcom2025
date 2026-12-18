@@ -33,6 +33,7 @@
           margin: 0 auto;
           width: vw(1454, 1920);
         }
+
         @media (min-width: $xl) {
           width: auto;
         }
@@ -144,6 +145,7 @@
       max-width: vw(513, 1920);
       margin: vw(58, 1920) auto 0;
     }
+
     @media (min-width: $xl) {
       max-width: 513px;
       margin: 58px auto 0;

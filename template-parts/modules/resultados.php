@@ -1,4 +1,4 @@
-<?php global $theme_uri;
+?<?php global $theme_uri;
 $calltoaction = @$args['calltoaction'];
 ?>
 
@@ -7,8 +7,8 @@ $calltoaction = @$args['calltoaction'];
   <div class="m-resultados-hero">
     <picture>
       <source media="(min-width: 1024px)" 
-      srcset="<?= $theme_uri ?>/assets/img/resultados-bg.png">
-      <img src="<?= $theme_uri ?>/assets/img/resultados-bg.jpg" alt="" width="1080" height="600" loading="lazy">
+      srcset="<?= $theme_uri ?>/dist/img/resultados-bg.png">
+      <img src="<?= $theme_uri ?>/dist/img/resultados-bg.jpg" alt="" width="1080" height="600" loading="lazy">
     </picture>
     <div class="container">
       <h2 class="m-resultados-title">

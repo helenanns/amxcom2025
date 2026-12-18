@@ -1,4 +1,4 @@
-<?php
+?<?php
 global $theme_uri;
 $fields = @$args["marcas"];
 $calltoaction = @$args["calltoaction"];
@@ -9,7 +9,7 @@ if ($fields): ?>
 
   <!-- Background -->
   <picture class="m-marcas-bg">
-      <img src="<?= $theme_uri ?>/assets/img/logo-grid2.png" width="146" height="94" alt="" loading="lazy" decoding="async">
+      <img src="<?= $theme_uri ?>/dist/img/logo-grid2.png" width="146" height="94" alt="" loading="lazy" decoding="async">
   </picture>
 
   <div class="container">

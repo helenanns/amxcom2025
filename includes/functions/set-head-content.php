@@ -1,11 +1,11 @@
-<?php
+?<?php
 
 add_action('wp_head', 'head_content');
 function head_content()
 {
 	global $theme_uri;
 
-	$default_image = get_template_directory_uri() . '/assets/img/og-default.jpg';
+	$default_image = get_template_directory_uri() . '/dist/img/og-default.jpg';
 	$og_image = $default_image;
 	$title = trim(wp_get_document_title());
 
@@ -37,11 +37,11 @@ function head_content()
 	?>
 
     <link rel="preload" as="image" href="https://amxcom.com.br/wp-content/uploads/2026/12/banner-principal-mobile-amxcom.jpg" media="(max-width: 1023px)">
-    <link rel="preload" href="<?php echo get_template_directory_uri(); ?>/assets/fonts/barlow/barlow-v13-latin-regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-    <link rel="preload" href="<?php echo get_template_directory_uri(); ?>/assets/fonts/barlow/barlow-v13-latin-500.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-    <link rel="preload" href="<?php echo get_template_directory_uri(); ?>/assets/fonts/barlow/barlow-v13-latin-600.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-    <link rel="preload" href="<?php echo get_template_directory_uri(); ?>/assets/fonts/barlow/barlow-v13-latin-700.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-    <link rel="preload" href="<?php echo get_template_directory_uri(); ?>/assets/fonts/barlow/barlow-v13-latin-300.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="<?php echo get_template_directory_uri(); ?>/dist/fonts/barlow/barlow-v13-latin-regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="<?php echo get_template_directory_uri(); ?>/dist/fonts/barlow/barlow-v13-latin-500.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="<?php echo get_template_directory_uri(); ?>/dist/fonts/barlow/barlow-v13-latin-600.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="<?php echo get_template_directory_uri(); ?>/dist/fonts/barlow/barlow-v13-latin-700.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="<?php echo get_template_directory_uri(); ?>/dist/fonts/barlow/barlow-v13-latin-300.woff2" as="font" type="font/woff2" crossorigin="anonymous">
 
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -49,10 +49,10 @@ function head_content()
 
     <title><?php echo esc_html($title); ?></title>
     
-    <link rel="apple-touch-icon" sizes="180x180" href="<?php echo $theme_uri; ?>/assets/img/favicon/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="<?php echo $theme_uri; ?>/assets/img/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="<?php echo $theme_uri; ?>/assets/img/favicon/favicon-16x16.png">
-    <link rel="manifest" href="<?php echo $theme_uri; ?>/assets/img/favicon/site.webmanifest">
+    <link rel="apple-touch-icon" sizes="180x180" href="<?php echo $theme_uri; ?>/dist/img/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="<?php echo $theme_uri; ?>/dist/img/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="<?php echo $theme_uri; ?>/dist/img/favicon/favicon-16x16.png">
+    <link rel="manifest" href="<?php echo $theme_uri; ?>/dist/img/favicon/site.webmanifest">
 
     <meta name="description" content="<?php echo esc_attr($description); ?>" />
     <meta property="og:title" content="<?php echo esc_attr($title); ?>" />
@@ -65,7 +65,7 @@ function head_content()
     <meta property="og:image" content="<?php echo esc_url($og_image); ?>" />
     <meta property="og:image:secure_url" content="<?php echo esc_url($og_image); ?>" />
     <meta property="og:logo" content="<?php echo esc_url(
-        get_template_directory_uri() . '/assets/img/logo.png'
+        get_template_directory_uri() . '/dist/img/logo.png'
     ); ?>" />
 
     <meta name="twitter:card" content="summary_large_image" />

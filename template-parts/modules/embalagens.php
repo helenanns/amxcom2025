@@ -1,4 +1,4 @@
-<?php 
+?<?php 
 global $theme_uri; 
 $fields = @$args['embalagens'];
 $calltoaction = @$args['calltoaction'];
@@ -18,7 +18,7 @@ $calltoaction = @$args['calltoaction'];
     </div>
     
     <div class="m-embalagens-img">
-        <img src="<?= $theme_uri ?>/assets/img/embalagens.png" width="375" height="402" alt="Embalagens criadas pela AMXCOM" loading="lazy">
+        <img src="<?= $theme_uri ?>/dist/img/embalagens.png" width="375" height="402" alt="Embalagens criadas pela AMXCOM" loading="lazy">
     </div>
     
     <div class="m-embalagens-description">
@@ -68,25 +68,25 @@ $calltoaction = @$args['calltoaction'];
     <ul>
       <li>
         <div class="m-embalagem-item">
-          <div class="m-embalagens-icon"><img src="<?= $theme_uri ?>/assets/img/estrategia.png" alt="Estratégia de comunicação visual" loading="lazy"></div>
+          <div class="m-embalagens-icon"><img src="<?= $theme_uri ?>/dist/img/estrategia.png" alt="Estratégia de comunicação visual" loading="lazy"></div>
             <div><strong>Estratégia</strong> de comunicação visual do produto</div>
         </div>
       </li>
       <li>
         <div class="m-embalagem-item">
-          <div class="m-embalagens-icon"><img src="<?= $theme_uri ?>/assets/img/ferramentas-de-design.png" alt="Design com propósito" loading="lazy"></div>
+          <div class="m-embalagens-icon"><img src="<?= $theme_uri ?>/dist/img/ferramentas-de-design.png" alt="Design com propósito" loading="lazy"></div>
           <div><strong>Design</strong> com propósito e storytelling visual</div>
         </div>
       </li>
       <li>
         <div class="m-embalagem-item">
-          <div class="m-embalagens-icon"><img src="<?= $theme_uri ?>/assets/img/caixa-de-coracao.png" alt="Embalagens comerciais e sustentáveis" loading="lazy"></div>
+          <div class="m-embalagens-icon"><img src="<?= $theme_uri ?>/dist/img/caixa-de-coracao.png" alt="Embalagens comerciais e sustentáveis" loading="lazy"></div>
             <div>Embalagens <strong>comerciais, premium e sustentáveis</strong></div>
         </div>
       </li>
       <li>
         <div class="m-embalagem-item">
-          <div class="m-embalagens-icon"><img src="<?= $theme_uri ?>/assets/img/analise.png" alt="Análise de concorrência" loading="lazy"></div>
+          <div class="m-embalagens-icon"><img src="<?= $theme_uri ?>/dist/img/analise.png" alt="Análise de concorrência" loading="lazy"></div>
             <div><strong>Análise</strong> de concorrência e diferenciação no PDV</div>
         </div>
       </li>

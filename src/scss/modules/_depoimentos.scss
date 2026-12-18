@@ -4,14 +4,14 @@
   padding-bottom: vw(87, 1080);
   position: relative;
   z-index: 2;
-  background-image: url('../img/depoimentos-bg-mobile.jpg');
+  background-image: url(../../img/depoimentos-bg-mobile.jpg);
   clip-path: polygon(0 8.3%, 100% 0%, 100% 100%, 0% 100%);
   background-size: cover;
 
   @media (min-width: $lg) {
     padding-top: vw(384, 1920);
     margin-top: - vw(313, 1920);
-    background-image: url('../img/depoimentos-bg.jpg');
+    background-image: url(../../img/depoimentos-bg.jpg);
     background-size: cover;
     background-position: center;
     clip-path: polygon(0 15.6%, 100% 0%, 100% 100%, 0% 100%);
@@ -80,7 +80,7 @@
       font-size: 61px;
     }
 
-    &:after {
+    &::after {
       position: absolute;
       bottom: - vw(5, 1080);
       content: '';
@@ -115,6 +115,7 @@
 
 
   .m-depoimentos-carousel{
+
     @media (min-width: $lg) {
       max-width: 58.5vw;
       margin: 0 auto;
@@ -154,6 +155,7 @@
   }
 
   .swiper-pagination {
+
     @media (min-width: $lg) {
       bottom: vw(21, 1920);
     }

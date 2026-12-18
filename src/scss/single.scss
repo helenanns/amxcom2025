@@ -88,13 +88,14 @@
 			font-size: rem(24px);
 		}
 
-		&:after {
+		&::after {
 			display: none;
 		}
 	}
 
 	h3 {
 		font-size: rem(19px);
+
 		@media (min-width: $lg) {
 			font-size: rem(21px);
 		}
@@ -102,6 +103,7 @@
 
 	h4 {
 		font-size: rem(17px);
+
 		@media (min-width: $lg) {
 			font-size: rem(16px);
 		}
@@ -109,6 +111,7 @@
 
 	h5 {
 		font-size: rem(15px);
+
 		@media (min-width: $lg) {
 			font-size: rem(16px);
 		}
@@ -177,10 +180,12 @@
 		float: left;
 		margin-right: 1.5em;
 	}
+
 	.alignright {
 		float: right;
 		margin-left: 1.5em;
 	}
+
 	.aligncenter {
 		margin-left: auto;
 		margin-right: auto;
@@ -317,6 +322,7 @@
 
 		img {
 			height: 18px;
+
 			@media (min-width: $lg) {
 				height: 24px;
 			}
@@ -368,6 +374,7 @@
 	background: #000;
 	color: $white;
 	margin-bottom: 16px;
+
 	@media (min-width: $lg) {
 		margin-bottom: 0;
 	}

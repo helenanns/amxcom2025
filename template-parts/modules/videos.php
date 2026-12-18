@@ -1,4 +1,4 @@
-<?php 
+?<?php 
 global $theme_uri; 
 $fields = @$args['videos'];
 $calltoaction = @$args['calltoaction'];
@@ -14,8 +14,8 @@ $calltoaction = @$args['calltoaction'];
 
   <!-- Background principal -->
   <picture class="m-videos-bg1">
-      <source media="(min-width: 1060px)" srcset="<?= $theme_uri ?>/assets/img/videos/video-bg-1-desktop.png">
-      <img src="<?= $theme_uri ?>/assets/img/videos/video-bg-1.jpg" alt="Detalhe gráfico abstrato em vermelho e preto com formas geométricas" loading="lazy">
+      <source media="(min-width: 1060px)" srcset="<?= $theme_uri ?>/dist/img/videos/video-bg-1-desktop.png">
+      <img src="<?= $theme_uri ?>/dist/img/videos/video-bg-1.jpg" alt="Detalhe gráfico abstrato em vermelho e preto com formas geométricas" loading="lazy">
   </picture>
 
   <!-- Banner e título -->
@@ -32,8 +32,8 @@ $calltoaction = @$args['calltoaction'];
 
     <div class="m-videos-banner">
       <picture>
-        <source media="(min-width: 1024px)" srcset="<?= $theme_uri ?>/assets/img/videos/camera-desktop.png">
-        <img src="<?= $theme_uri ?>/assets/img/videos/camera.png" alt="Câmera de produção audiovisual" width="231" height="360" loading="lazy">
+        <source media="(min-width: 1024px)" srcset="<?= $theme_uri ?>/dist/img/videos/camera-desktop.png">
+        <img src="<?= $theme_uri ?>/dist/img/videos/camera.png" alt="Câmera de produção audiovisual" width="231" height="360" loading="lazy">
       </picture>
 
       <div class="content">
@@ -72,7 +72,7 @@ $calltoaction = @$args['calltoaction'];
                           >
                         </div>
                         <button class="lazy-play" aria-label="Tocar vídeo do depoimento">
-                          <?php echo file_get_contents($theme_uri . '/assets/img/icons/play.svg'); ?>
+                          <?php echo file_get_contents($theme_uri . '/dist/img/icons/play.svg'); ?>
                         </button>
                       </div>
                     </article>
@@ -92,25 +92,25 @@ $calltoaction = @$args['calltoaction'];
     <ul>
         <li>
           <div class="m-videos-list-icon">
-            <img src="<?= $theme_uri ?>/assets/img/roteiro.png" alt="Ícone representando roteiro" loading="lazy">
+            <img src="<?= $theme_uri ?>/dist/img/roteiro.png" alt="Ícone representando roteiro" loading="lazy">
           </div>
           <div class="m-videos-list-content">Roteiro estratégico com foco em <strong>diferenciação</strong></div>
         </li>
         <li>
           <div class="m-videos-list-icon">
-            <img src="<?= $theme_uri ?>/assets/img/claquete.png" alt="Ícone representando produção" loading="lazy">
+            <img src="<?= $theme_uri ?>/dist/img/claquete.png" alt="Ícone representando produção" loading="lazy">
           </div>
           <div>Produção e direção <strong>criativa</strong></div>
         </li>
         <li>
           <div class="m-videos-list-icon">
-            <img src="<?= $theme_uri ?>/assets/img/edicao-de-filme.png" alt="Ícone representando edição de vídeo" loading="lazy">
+            <img src="<?= $theme_uri ?>/dist/img/edicao-de-filme.png" alt="Ícone representando edição de vídeo" loading="lazy">
           </div>
           <div>Edição <strong>cinematográfica e storytelling</strong></div>
         </li>
         <li>
           <div class="m-videos-list-icon">
-            <img src="<?= $theme_uri ?>/assets/img/video-player.png" alt="Ícone representando vídeos comerciais" loading="lazy">
+            <img src="<?= $theme_uri ?>/dist/img/video-player.png" alt="Ícone representando vídeos comerciais" loading="lazy">
           </div>
           <div>Vídeos <strong>comerciais, institucionais</strong> e de <strong>campanha</strong></div>
         </li>

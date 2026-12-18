@@ -1,4 +1,4 @@
-<?php global $theme_uri; ?>
+?<?php global $theme_uri; ?>
 
 <article class="m-card-blog" itemscope itemtype="https://schema.org/BlogPosting">
     <a href="<?php the_permalink(); ?>" title="Leia mais sobre <?php the_title_attribute(); ?>" aria-label="Leia mais: <?php the_title_attribute(); ?>">
@@ -26,7 +26,7 @@
         <span class="readmore">
             Continue lendo
             <img 
-                src="<?= $theme_uri ?>/assets/img/divisa-direita.png" 
+                src="<?= $theme_uri ?>/dist/img/divisa-direita.png" 
                 alt="Ícone de seta" 
                 loading="lazy" 
                 width="9" height="13"
