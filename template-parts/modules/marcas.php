@@ -1,11 +1,11 @@
-﻿<?php
+?<?php
 global $theme_uri;
 $fields = @$args["marcas"];
 $calltoaction = @$args["calltoaction"];
 
 if ($fields): ?>
 
-<section class="m-marcas" role="region" aria-label="SeÃ§Ã£o de marcas">
+<section class="m-marcas" role="region" aria-label="Seção de marcas">
 
   <!-- Background -->
   <picture class="m-marcas-bg">
@@ -75,8 +75,8 @@ if ($fields): ?>
             <?php endforeach; ?>
         </div>
       </div>
-      <div class="swiper-button-prev" aria-label="BotÃ£o para slide anterior"></div>
-      <div class="swiper-button-next" aria-label="BotÃ£o para prÃ³ximo slide"></div>
+      <div class="swiper-button-prev" aria-label="Botão para slide anterior"></div>
+      <div class="swiper-button-next" aria-label="Botão para próximo slide"></div>
     </div>
   <?php endif; ?>
 
@@ -88,7 +88,7 @@ if ($fields): ?>
             <div class="item-container">   
               <img src="<?php echo esc_url($topic["imagem"]["url"]); ?>" 
                    alt="<?= esc_attr(
-                     $topic["imagem"]["alt"] ?? "Ãcone representativo" . " " . $topic["conteudo"]
+                     $topic["imagem"]["alt"] ?? "Ícone representativo" . " " . $topic["conteudo"]
                    ) ?>" loading="lazy">
               <?php if (!empty($topic["conteudo"])): ?>
                   <span><?= esc_html($topic["conteudo"]) ?></span>

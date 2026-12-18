@@ -1,4 +1,4 @@
-﻿<?php global $theme_uri;
+?<?php global $theme_uri;
 $calltoaction = @$args['calltoaction'];
 ?>
 
@@ -12,26 +12,26 @@ $calltoaction = @$args['calltoaction'];
     </picture>
     <div class="container">
       <h2 class="m-resultados-title">
-        RESULTADOS NÃƒO SE PROMETEM.
+        RESULTADOS NÃO SE PROMETEM.
       </h2>
 
       <h3 class="m-resultados-subtitle">
         Se entregam.
       </h3> 
 
-      <p>Cada projeto Ã© uma histÃ³ria de transformaÃ§Ã£o.</p>
+      <p>Cada projeto é uma história de transformação.</p>
     </div>
   </div>
 
   <div class="container">
     <div class="m-resultados-content">
-      <p>Empresas que nos escolheram nÃ£o apenas cresceram, <strong>mudaram a forma de pensar o marketing.</strong></p>
+      <p>Empresas que nos escolheram não apenas cresceram, <strong>mudaram a forma de pensar o marketing.</strong></p>
 
-      <p>Ajudamos negÃ³cios de diversos segmentos a ganharem clareza, valor e resultados sustentÃ¡veis.</p>
+      <p>Ajudamos negócios de diversos segmentos a ganharem clareza, valor e resultados sustentáveis.</p>
 
       <div class="m-button">
          <a href="<?= esc_url( $calltoaction ); ?>" target="_blank" rel="noopener noreferrer">
-              <span>Quero entender como a AMXCOM pode transformar meu negÃ³cio</span>
+              <span>Quero entender como a AMXCOM pode transformar meu negócio</span>
           </a>
       </div>
 

@@ -1,4 +1,4 @@
-﻿<?php
+?<?php
 get_header();
 
 if ( have_posts() ) :
@@ -93,7 +93,7 @@ if ( have_posts() ) :
               </a>
               <div>
                 <p class="mv-title"><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></p>
-                <span class="post-date"><img src="<?= $theme_uri ?>/dist/img/cronograma.png" alt="Data da publicaÃ§Ã£o"> <?php echo get_the_date('d/m/Y'); ?></span>
+                <span class="post-date"><img src="<?= $theme_uri ?>/dist/img/cronograma.png" alt="Data da publicação"> <?php echo get_the_date('d/m/Y'); ?></span>
               </div>
             </div>
           <?php

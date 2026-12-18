@@ -1,4 +1,4 @@
-﻿<?php global $theme_uri; ?>
+?<?php global $theme_uri; ?>
 
 <header class="m-header">
 
@@ -24,7 +24,7 @@
                     <img src="<?= $theme_uri ?>/dist/img/logo.png" width="146" fetchpriority="high" height="94" alt="<?php echo get_bloginfo('name'); ?>" data-pagespeed-no-transform>
                 </picture>
             </a>
-            <button class="m-button-hamburger desktop-none JS__toggle-menu" aria-label="Abrir menu de navegaÃ§Ã£o">
+            <button class="m-button-hamburger desktop-none JS__toggle-menu" aria-label="Abrir menu de navegação">
                 <span class="m-button-hamburger-inner"></span>
             </button>
         </div>

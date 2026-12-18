@@ -1,4 +1,4 @@
-﻿<?php global $theme_uri;
+?<?php global $theme_uri;
 $calltoaction = @$args['calltoaction'];
 ?>
 
@@ -6,28 +6,28 @@ $calltoaction = @$args['calltoaction'];
 
   <div class="container">
     <h2 class="title">
-      Seu site nÃ£o Ã© um cartÃ£o de visita.
+      Seu site não é um cartão de visita.
     </h2>
   </div>
 
   <picture class="m-site-img">
     <source media="(min-width: 1024px)" 
     srcset="<?= $theme_uri ?>/dist/img/sites-desktop.png">
-    <img src="<?= $theme_uri ?>/dist/img/sites.png" alt="IlustraÃ§Ã£o de sites estratÃ©gicos da AMXCOM" loading="lazy">
+    <img src="<?= $theme_uri ?>/dist/img/sites.png" alt="Ilustração de sites estratégicos da AMXCOM" loading="lazy">
   </picture>
 
   <div class="m-site-content">
     <h3 class="subtitle">
-      Ã‰ sua maior <strong>mÃ¡quina de vendas</strong>
+      É sua maior <strong>máquina de vendas</strong>
     </h3>
 
     <p class="description">
-      PÃ¡ginas criadas <span>com propÃ³sito,</span> <span class="grey"><span>design e performance para</span> <span>gerar resultados reais.</span></span>
+      Páginas criadas <span>com propósito,</span> <span class="grey"><span>design e performance para</span> <span>gerar resultados reais.</span></span>
     </p>
 
     <div class="content">
-      <p>NA AMXCOM, NÃƒO CRIAMOS SITES, <strong>CRIAMOS JORNADAS DE CONVERSÃƒO.</strong></p>
-      <p>Cada pÃ¡gina Ã© pensada com storytelling, UX, copywriting e SEO alinhados Ã  estratÃ©gia comercial do seu negÃ³cio.</p>
+      <p>NA AMXCOM, NÃO CRIAMOS SITES, <strong>CRIAMOS JORNADAS DE CONVERSÃO.</strong></p>
+      <p>Cada página é pensada com storytelling, UX, copywriting e SEO alinhados à estratégia comercial do seu negócio.</p>
     </div>
   </div>
 
@@ -35,7 +35,7 @@ $calltoaction = @$args['calltoaction'];
 
     <div class="m-site-result-wrapper">
 
-      <img src="<?= $theme_uri ?>/dist/img/site-image.png" alt="MÃ£o segurando smartphone com pÃ¡gina de vendas exibindo a mensagem 'Transformar sua vida e seu negÃ³cio'" loading="lazy">
+      <img src="<?= $theme_uri ?>/dist/img/site-image.png" alt="Mão segurando smartphone com página de vendas exibindo a mensagem 'Transformar sua vida e seu negócio'" loading="lazy">
 
       <div class="m-site-result-title-wrapper">
         <span class="m-site-result-title">O resultado?</span>
@@ -47,16 +47,16 @@ $calltoaction = @$args['calltoaction'];
         <div class="container">
           <ul>
             <li>
-              Arquitetura de <strong>informaÃ§Ã£o estratÃ©gica</strong>
+              Arquitetura de <strong>informação estratégica</strong>
             </li>
             <li>
-              <strong>Copywriting</strong> com gatilhos de diferenciaÃ§Ã£o
+              <strong>Copywriting</strong> com gatilhos de diferenciação
             </li>
             <li>
-              <strong>OtimizaÃ§Ã£o</strong> de velocidade, SEO e performance
+              <strong>Otimização</strong> de velocidade, SEO e performance
             </li>
             <li>
-              <strong>IntegraÃ§Ã£o total</strong> com CRM e automaÃ§Ãµes
+              <strong>Integração total</strong> com CRM e automações
             </li>
           </ul>
         </div>

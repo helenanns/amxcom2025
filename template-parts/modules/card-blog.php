@@ -1,4 +1,4 @@
-﻿<?php global $theme_uri; ?>
+?<?php global $theme_uri; ?>
 
 <article class="m-card-blog" itemscope itemtype="https://schema.org/BlogPosting">
     <a href="<?php the_permalink(); ?>" title="Leia mais sobre <?php the_title_attribute(); ?>" aria-label="Leia mais: <?php the_title_attribute(); ?>">
@@ -14,7 +14,7 @@
         <?php endif; ?>
 
         <span class="date" itemprop="datePublished" content="<?php echo get_the_date('c'); ?>">
-            <?php echo get_the_date('d â€¢ m â€¢ Y'); ?>
+            <?php echo get_the_date('d • m • Y'); ?>
         </span>
 
         <h3 class="m-card-blog__title" itemprop="headline"><?php the_title(); ?></h3>
@@ -27,7 +27,7 @@
             Continue lendo
             <img 
                 src="<?= $theme_uri ?>/dist/img/divisa-direita.png" 
-                alt="Ãcone de seta" 
+                alt="Ícone de seta" 
                 loading="lazy" 
                 width="9" height="13"
                 role="presentation"

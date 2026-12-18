@@ -1,4 +1,4 @@
-﻿<?php
+?<?php
 
 add_action('wp_head', 'head_content');
 function head_content()
@@ -20,9 +20,9 @@ function head_content()
 			$og_image = get_the_post_thumbnail_url(get_queried_object_id(), 'full');
 		}
 	} elseif (is_home()) {
-		$title = 'Blog AMXCOM | Tecnologia, InovaÃ§Ã£o e NegÃ³cios.';
+		$title = 'Blog AMXCOM | Tecnologia, Inovação e Negócios.';
 		$description =
-			'ConheÃ§a o blog da AMXCOM, Hub de InovaÃ§Ã£o e Marketing. ConteÃºdos sobre branding, marketing estratÃ©gico, design, comunicaÃ§Ã£o, embalagens e inovaÃ§Ã£o para empresas.';
+			'Conheça o blog da AMXCOM, Hub de Inovação e Marketing. Conteúdos sobre branding, marketing estratégico, design, comunicação, embalagens e inovação para empresas.';
 	} else {
 		$description = get_bloginfo('description');
 	}
@@ -30,7 +30,7 @@ function head_content()
 	$description = trim(wp_strip_all_tags($description));
 	if (empty($description)) {
 		$description =
-			'AMXCOM cria marcas fortes, estratÃ©gias digitais, embalagens, sites, vÃ­deos e experiÃªncias para gerar resultados reais.';
+			'AMXCOM cria marcas fortes, estratégias digitais, embalagens, sites, vídeos e experiências para gerar resultados reais.';
 	}
 
 	$canonical = esc_url(home_url(add_query_arg(null, null)));

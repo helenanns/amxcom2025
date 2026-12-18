@@ -1,4 +1,4 @@
-﻿<?php global $theme_uri;
+?<?php global $theme_uri;
 $facebook = get_field("facebook", "options");
 $instagram = get_field("instagram", "options");
 $linkedin = get_field("linkedin", "options");
@@ -11,7 +11,7 @@ $calltoaction = get_field("calltoaction", "options");
 ?>
 </main>
 
-<footer class="m-footer" id="contato" role="contentinfo" aria-label="RodapÃ©">
+<footer class="m-footer" id="contato" role="contentinfo" aria-label="Rodapé">
 
     <div class="container">
         
@@ -74,7 +74,7 @@ $calltoaction = get_field("calltoaction", "options");
             
             <div class="m-footer-email"><?= $email ?: "" ?></div>
 
-            <div class="m-footer-endereco">Av Rafael Vitta, 1100 SALA 4 <br> SÃ£o Domingos, Americana - SP</div>
+            <div class="m-footer-endereco">Av Rafael Vitta, 1100 SALA 4 <br> São Domingos, Americana - SP</div>
         </div>
 
     </div>
@@ -105,7 +105,7 @@ $calltoaction = get_field("calltoaction", "options");
 </html>
 <!--
 
-â–ˆâ–‘â–ˆ â–ˆâ–‘â–‘ â–ˆâ–„â–‘â–ˆ â–ˆâ–„â–‘â–ˆ â–ˆâ–„â–‘â–ˆ â–ˆâ–€
-â–ˆâ–€â–ˆ â–ˆâ–„â–„ â–ˆâ–‘â–€â–ˆ â–ˆâ–‘â–€â–ˆ â–ˆâ–‘â–€â–ˆ â–„â–ˆ
-Æ¸ÌµÌ¡ÓœÌµÌ¨Ì„Æ· ð—ð–¾ð—…ð–¾ð—‡ð–ºð—‡ð—‡ð—Œ ð–½ð–¾ð—
+█░█ █░░ █▄░█ █▄░█ █▄░█ █▀
+█▀█ █▄▄ █░▀█ █░▀█ █░▀█ ▄█
+Ƹ̵̡Ӝ̵̨̄Ʒ 𝗁𝖾𝗅𝖾𝗇𝖺𝗇𝗇𝗌 𝖽𝖾𝗏
 -->

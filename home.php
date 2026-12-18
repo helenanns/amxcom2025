@@ -1,4 +1,4 @@
-﻿<?php get_header();
+?<?php get_header();
 global $theme_uri;
 global $wpdb;
 ?>
@@ -38,7 +38,7 @@ global $wpdb;
 
                   <div class="post-content">
                       <span class="post-date tag">
-                          <img src="<?= $theme_uri ?>/dist/img/cronograma.png" alt="Data da publicaÃ§Ã£o" height="13" width="13">
+                          <img src="<?= $theme_uri ?>/dist/img/cronograma.png" alt="Data da publicação" height="13" width="13">
                           <?php echo get_the_date('d/m/Y'); ?>
                         </span>
                       <h2 class="title"><?php the_title(); ?></h2>
@@ -48,7 +48,7 @@ global $wpdb;
 
                 <div class="post-info">
                     <span class="post-date tag">
-                      <img src="<?= $theme_uri ?>/dist/img/cronograma.png" alt="Data da publicaÃ§Ã£o">
+                      <img src="<?= $theme_uri ?>/dist/img/cronograma.png" alt="Data da publicação">
                       <?php echo get_the_date('d/m/Y'); ?>
                     </span>
 
@@ -75,8 +75,8 @@ global $wpdb;
           <?php echo paginate_links([
           	'total' => $query->max_num_pages,
           	'current' => $paged,
-          	'prev_text' => 'â€¹',
-          	'next_text' => 'â€º',
+          	'prev_text' => '‹',
+          	'next_text' => '›',
           	'format' => 'page/%#%',
           	'base' => get_pagenum_link(1) . '%_%',
           ]); ?>
@@ -114,7 +114,7 @@ global $wpdb;
               </a>
               <div>
                 <p class="mv-title"><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></p>
-                <span class="post-date"><img src="<?= $theme_uri ?>/dist/img/cronograma.png" alt="Data da publicaÃ§Ã£o"> <?php echo get_the_date('d/m/Y'); ?></span>
+                <span class="post-date"><img src="<?= $theme_uri ?>/dist/img/cronograma.png" alt="Data da publicação"> <?php echo get_the_date('d/m/Y'); ?></span>
               </div>
             </div>
           <?php

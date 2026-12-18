@@ -1,4 +1,4 @@
-﻿<?php global $theme_uri;
+?<?php global $theme_uri;
 $fields = @$args['eventos'];
 $calltoaction = @$args['calltoaction'];
 
@@ -12,17 +12,17 @@ if ($fields):
     <img src="<?= $theme_uri ?>/dist/img/favoritos.png" width="146" height="94" alt="" class="m-eventos-bg">
 
     <div class="container">
-      <h2 class="m-eventos-title">Sua marca nÃ£o deve apenas aparecer.</h2>
+      <h2 class="m-eventos-title">Sua marca não deve apenas aparecer.</h2>
 
       <h3 class="m-eventos-subtitle">
         <span>Ela precisa </span> <span>ser lembrada.</span>
       </h3>
 
-      <p>Eventos e feiras sÃ£o momentos de <strong>conexÃ£o emocional.</strong></p>
+      <p>Eventos e feiras são momentos de <strong>conexão emocional.</strong></p>
 
-      <p>Por isso, criamos experiÃªncias de marca que encantam e geram networking de alto valor.</p>
+      <p>Por isso, criamos experiências de marca que encantam e geram networking de alto valor.</p>
 
-      <p>Da cenografia ao material promocional, a AMXCOM cria <strong>presenÃ§as que dominam o ambiente e a mente do pÃºblico.</strong></p>
+      <p>Da cenografia ao material promocional, a AMXCOM cria <strong>presenças que dominam o ambiente e a mente do público.</strong></p>
     </div>
 
     <?php if ( ! empty( $fields['carrossel'] ) ) : ?>
@@ -52,8 +52,8 @@ if ($fields):
 
         </div>
         <!-- <div class="swiper-pagination"></div> -->
-        <div class="swiper-button-prev" aria-label="BotÃ£o para slide anterior"></div>
-        <div class="swiper-button-next" aria-label="BotÃ£o para prÃ³ximo slide"></div>
+        <div class="swiper-button-prev" aria-label="Botão para slide anterior"></div>
+        <div class="swiper-button-next" aria-label="Botão para próximo slide"></div>
       </div>
     <?php endif; ?>
 
@@ -67,25 +67,25 @@ if ($fields):
       <li>
         <div class="m-eventos-item">
           <div class="m-eventos-icon"><img src="<?= $theme_uri ?>/dist/img/megafone.png" alt="Materiais promocionais" loading="lazy"></div>
-          ProduÃ§Ã£o e gestÃ£o de materiais promocionais
+          Produção e gestão de materiais promocionais
         </div>
       </li>
       <li>
         <div class="m-eventos-item">
-          <div class="m-eventos-icon"><img src="<?= $theme_uri ?>/dist/img/gravacao-de-voz.png" alt="AtivaÃ§Ãµes e experiÃªncias sensoriais" loading="lazy"></div>
-          AÃ§Ãµes de ativaÃ§Ã£o e experiÃªncias sensoriais
+          <div class="m-eventos-icon"><img src="<?= $theme_uri ?>/dist/img/gravacao-de-voz.png" alt="Ativações e experiências sensoriais" loading="lazy"></div>
+          Ações de ativação e experiências sensoriais
         </div>
       </li>
       <li>
         <div class="m-eventos-item">
           <div class="m-eventos-icon"><img src="<?= $theme_uri ?>/dist/img/gravacao-de-video.png" alt="Cobertura audiovisual" loading="lazy"></div>
-          Cobertura fotogrÃ¡fica e audiovisual estratÃ©gica
+          Cobertura fotográfica e audiovisual estratégica
         </div>
       </li>
       <li>
         <div class="m-eventos-item">
-          <div class="m-eventos-icon"><img src="<?= $theme_uri ?>/dist/img/calendarios.png" alt="GestÃ£o de eventos" loading="lazy"></div>
-          GestÃ£o de House em Eventos
+          <div class="m-eventos-icon"><img src="<?= $theme_uri ?>/dist/img/calendarios.png" alt="Gestão de eventos" loading="lazy"></div>
+          Gestão de House em Eventos
         </div>
       </li>
     </ul>
